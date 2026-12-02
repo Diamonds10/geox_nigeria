@@ -4,6 +4,10 @@ Code, input parameters and result tables for:
 
 > Inuwa, H., Leonard, A. and Hirmer, S. *Delivering green hydrogen to Africa's heavy industry: a spatial supply-chain analysis of four Nigerian cement plants.* Submitted to *Joule*.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24753946.svg)](https://doi.org/10.5281/zenodo.24753946)
+
+The version used in the submitted manuscript is archived at Zenodo: <https://doi.org/10.5281/zenodo.24753946> (`v1.0-joule-submission`). <https://doi.org/10.5281/zenodo.24753945> always resolves to the latest version.
+
 The study links the kiln heat demand of four cement plants (Obajana, Ibese, Obu and Kalambaina) to hourly-optimised renewable hydrogen and ammonia production at 552 locations in Nigeria. It then adds truck or pipeline delivery and ammonia cracking, tests four cost-of-capital scenarios, and calculates the carbon price at which hydrogen breaks even with each incumbent kiln fuel.
 
 The model extends [Geo-X](https://github.com/ClimateCompatibleGrowth/Geo-X) (Halloran et al., 2024). The general Geo-X guide (setup, input preparation and Snakemake rules) is in [`docs/geox_model_guide.md`](docs/geox_model_guide.md).
@@ -91,6 +95,6 @@ Source registers for each parameter set are in the CSV files beside them (for ex
 
 ## Citation
 
-Please cite the paper above and the Geo-X model:
+Please cite the paper above, the archived code (Inuwa, H., Leonard, A. and Hirmer, S. (2026). *Green hydrogen for Nigerian cement kilns: code and data*, v1.0-joule-submission. Zenodo. <https://doi.org/10.5281/zenodo.24753946>) and the Geo-X model:
 
 Halloran, C., Leonard, A., Salmon, N., Müller, L. and Hirmer, S. (2024). GeoH2 model: Geospatial cost optimization of green hydrogen production including storage and transportation. *MethodsX* 12, 102660. <https://doi.org/10.1016/j.mex.2024.102660>

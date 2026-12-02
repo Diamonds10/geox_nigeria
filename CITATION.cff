@@ -9,6 +9,12 @@ authors:
 - family-names: "Hirmer"
   given-names: "Stephanie"
 url: "https://github.com/Diamonds10/geox_nigeria"
+repository-code: "https://github.com/Diamonds10/geox_nigeria"
+doi: 10.5281/zenodo.24753945
+identifiers:
+- type: doi
+  value: 10.5281/zenodo.24753946
+  description: "v1.0-joule-submission (version submitted to Joule)"
 license: MIT
 preferred-citation:
   type: article
