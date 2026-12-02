@@ -1,0 +1,25 @@
+product,plant,substitution_pct,min_source_cost_eur_per_kg_useful_h2,h3_index,zone,feasible_hexagons
+hydrogen,Obajana,30,6.6479,8458541ffffffff,North East,549
+hydrogen,Ibese,30,6.6479,8458541ffffffff,North East,552
+hydrogen,Obu,30,6.6479,8458541ffffffff,North East,552
+hydrogen,Kalambaina,30,6.6479,8458541ffffffff,North East,552
+hydrogen,Obajana,60,6.73396,845842dffffffff,North East,491
+hydrogen,Ibese,60,6.6479,8458541ffffffff,North East,541
+hydrogen,Obu,60,6.6479,8458541ffffffff,North East,550
+hydrogen,Kalambaina,60,6.6479,8458541ffffffff,North East,552
+hydrogen,Obajana,100,6.86528,845842dffffffff,North East,146
+hydrogen,Ibese,100,6.73729,845842dffffffff,North East,364
+hydrogen,Obu,100,6.6479,8458541ffffffff,North East,544
+hydrogen,Kalambaina,100,6.6479,8458541ffffffff,North East,548
+ammonia,Obajana,30,6.50821,845842dffffffff,North East,548
+ammonia,Ibese,30,6.50821,845842dffffffff,North East,549
+ammonia,Obu,30,6.50821,845842dffffffff,North East,552
+ammonia,Kalambaina,30,6.50821,845842dffffffff,North East,552
+ammonia,Obajana,60,6.50821,845842dffffffff,North East,352
+ammonia,Ibese,60,6.50821,845842dffffffff,North East,518
+ammonia,Obu,60,6.50821,845842dffffffff,North East,548
+ammonia,Kalambaina,60,6.50821,845842dffffffff,North East,549
+ammonia,Obajana,100,6.50821,845842dffffffff,North East,46
+ammonia,Ibese,100,6.50821,845842dffffffff,North East,206
+ammonia,Obu,100,6.50821,845842dffffffff,North East,526
+ammonia,Kalambaina,100,6.50821,845842dffffffff,North East,541

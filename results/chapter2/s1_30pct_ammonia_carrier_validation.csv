@@ -1,0 +1,5 @@
+plant,best_h3_index,production_eur_per_kg_nh3,water_eur_per_kg_nh3,delivered_eur_per_kg_nh3,upstream_eur_per_kg_useful_h2,distance_km,simulated_hexagons,analytically_scaled_hexagons,infeasible_hexagons,maximum_component_residual_eur_per_kg_nh3
+Obajana Cement (Kogi),845842dffffffff,1.574213,0.00484,1.642461,10.278055,973.11,548,0,4,3.82e-07
+Ibese Cement (Ogun),845842dffffffff,1.574213,0.00484,1.664911,10.418542,1338.698,27,522,3,3.877e-07
+Obu Cement (Edo),845842dffffffff,1.574213,0.00484,1.646639,10.3042,1047.501,6,546,0,3.877e-07
+Kalambaina Cement (Sokoto),845842dffffffff,1.574213,0.00484,1.63647,10.240566,878.76,2,550,0,3.877e-07

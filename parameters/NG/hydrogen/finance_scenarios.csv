@@ -1,0 +1,5 @@
+finance_scenario,label,interest_rate,description,columns_set
+S1,cash_constrained_private,0.163,"High general interest-rate environment; private project sponsor bears project risk","Solar interest rate; Wind interest rate; Hydro interest rate; Geothermal interest rate; Plant interest rate; Infrastructure interest rate"
+S2,cash_constrained_derisked,0.094,"High general interest-rate environment; source study assumes a European public price and offtake guarantee","Solar interest rate; Wind interest rate; Hydro interest rate; Geothermal interest rate; Plant interest rate; Infrastructure interest rate"
+S3,investment_friendly_private,0.133,"Low general interest-rate environment; private project sponsor bears project risk","Solar interest rate; Wind interest rate; Hydro interest rate; Geothermal interest rate; Plant interest rate; Infrastructure interest rate"
+S4,investment_friendly_derisked,0.064,"Low general interest-rate environment; source study assumes a European public price and offtake guarantee","Solar interest rate; Wind interest rate; Hydro interest rate; Geothermal interest rate; Plant interest rate; Infrastructure interest rate"

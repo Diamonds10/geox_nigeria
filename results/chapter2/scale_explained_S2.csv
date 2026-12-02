@@ -1,0 +1,25 @@
+delivery_case,plant,substitution_pct,best_h3_index,zone,mode,production_water,transport,cracking_terminal,total_eur_per_kg_useful_h2,site_changed,land_limit
+h2_25bar,Ibese,30,8458159ffffffff,NW,trucking,7.0339,1.8570,0.0000,8.8909,False,False
+h2_25bar,Ibese,60,8458159ffffffff,NW,pipeline,7.0339,1.3849,0.0000,8.4187,False,False
+h2_25bar,Ibese,100,8458093ffffffff,NE,pipeline,6.7449,1.2368,0.0000,7.9817,True,False
+h2_25bar,Kalambaina,30,8458153ffffffff,NW,on site,7.4658,0.0000,0.0000,7.4658,False,False
+h2_25bar,Kalambaina,60,8458159ffffffff,NW,pipeline,7.0339,0.2906,0.0000,7.3245,True,False
+h2_25bar,Kalambaina,100,8458159ffffffff,NW,pipeline,7.0339,0.1768,0.0000,7.2107,False,False
+h2_25bar,Obajana,30,8458091ffffffff,NE,trucking,6.6765,1.8041,0.0000,8.4806,False,False
+h2_25bar,Obajana,60,8458093ffffffff,NE,pipeline,6.7444,1.0322,0.0000,7.7766,True,False
+h2_25bar,Obajana,100,8458093ffffffff,NE,pipeline,7.0860,1.1515,0.0000,8.2375,False,True
+h2_25bar,Obu,30,84580e1ffffffff,NW,trucking,6.8659,1.7885,0.0000,8.6544,False,False
+h2_25bar,Obu,60,8458091ffffffff,NE,trucking,6.6765,1.9657,0.0000,8.6422,True,False
+h2_25bar,Obu,100,84580e5ffffffff,NW,pipeline,7.0240,1.2503,0.0000,8.2743,True,False
+nh3_carrier,Ibese,30,845842dffffffff,NE,trucking,6.5082,0.5049,0.7109,7.7240,False,False
+nh3_carrier,Ibese,60,845842dffffffff,NE,trucking,6.5082,0.5048,0.6557,7.6687,False,False
+nh3_carrier,Ibese,100,845842dffffffff,NE,trucking,6.5082,0.5069,0.6219,7.6369,False,False
+nh3_carrier,Kalambaina,30,845842dffffffff,NE,trucking,6.5082,0.3374,0.7828,7.6284,False,False
+nh3_carrier,Kalambaina,60,845842dffffffff,NE,trucking,6.5082,0.3365,0.7139,7.5586,False,False
+nh3_carrier,Kalambaina,100,845842dffffffff,NE,trucking,6.5082,0.3361,0.6717,7.5160,False,False
+nh3_carrier,Obajana,30,845842dffffffff,NE,trucking,6.5082,0.3728,0.6853,7.5664,False,False
+nh3_carrier,Obajana,60,845842dffffffff,NE,trucking,6.5082,0.3698,0.6350,7.5130,False,False
+nh3_carrier,Obajana,100,845842dffffffff,NE,trucking,6.5082,0.3679,0.6041,7.4803,False,False
+nh3_carrier,Obu,30,845842dffffffff,NE,trucking,6.5082,0.3973,0.7632,7.6687,False,False
+nh3_carrier,Obu,60,845842dffffffff,NE,trucking,6.5082,0.3966,0.6981,7.6029,False,False
+nh3_carrier,Obu,100,845842dffffffff,NE,trucking,6.5082,0.3951,0.6581,7.5614,False,False

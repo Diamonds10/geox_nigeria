@@ -1,0 +1,624 @@
+year,basis,commodity,hs_code,exporter_iso3,exporter,importer_iso3,importer,net_weight_t,trade_value_usd,weight_estimated_by_comtrade
+2023,exporter_reported,clinker,252310,AGO,Angola,COD,Dem. Rep. of the Congo,59.732131,1794.27,False
+2023,exporter_reported,clinker,252310,AGO,Angola,GHA,Ghana,501276.5,15984409.0,False
+2023,exporter_reported,clinker,252310,AGO,Angola,ZAF,South Africa,0.03,30.0,False
+2023,exporter_reported,clinker,252310,AGO,Angola,TGO,Togo,29600.0,828000.0,False
+2023,exporter_reported,clinker,252310,AGO,Angola,BFA,Burkina Faso,29450.0,815208.0,False
+2023,exporter_reported,clinker,252310,BWA,Botswana,ZWE,Zimbabwe,2.115,1120.96,False
+2023,exporter_reported,clinker,252310,CMR,Cameroon,FRA,France,0.11,16.949,False
+2023,exporter_reported,clinker,252310,CMR,Cameroon,DEU,Germany,0.01,33.243,False
+2023,exporter_reported,grey cement,252329,AGO,Angola,CHN,China,16.138367,504.52,False
+2023,exporter_reported,grey cement,252329,AGO,Angola,COD,Dem. Rep. of the Congo,20059.643211,2921098.39,False
+2023,exporter_reported,grey cement,252329,AGO,Angola,DEU,Germany,0.006,5.0,False
+2023,exporter_reported,grey cement,252329,AGO,Angola,PRT,Portugal,0.102,106.54,False
+2023,exporter_reported,grey cement,252329,AGO,Angola,SHN,Saint Helena,2.0,74.5,False
+2023,exporter_reported,grey cement,252329,AGO,Angola,STP,Sao Tome and Principe,25050.82,1779066.28,False
+2023,exporter_reported,grey cement,252329,AGO,Angola,ZAF,South Africa,0.03,30.0,False
+2023,exporter_reported,grey cement,252329,BWA,Botswana,NAM,Namibia,1.81,555.145,False
+2023,exporter_reported,grey cement,252329,BWA,Botswana,ZWE,Zimbabwe,1133.085,138168.153,False
+2023,exporter_reported,grey cement,252329,BDI,Burundi,COD,Dem. Rep. of the Congo,6.7,680.398,False
+2023,exporter_reported,grey cement,252329,CMR,Cameroon,CAF,Central African Rep.,3.0,480.946,False
+2023,exporter_reported,grey cement,252329,CMR,Cameroon,TCD,Chad,351.025,91812.391,False
+2023,exporter_reported,grey cement,252329,CMR,Cameroon,GNQ,Equatorial Guinea,4140.0,401411.64,False
+2023,exporter_reported,grey cement,252329,CMR,Cameroon,GAB,Gabon,601.42,35358.026,False
+2023,exporter_reported,grey cement,252329,CPV,Cabo Verde,PRT,Portugal,0.06,56.489,False
+2023,importer_reported,clinker,252310,DZA,Algeria,AUT,Austria,0.22,969.898,False
+2023,importer_reported,clinker,252310,DZA,Algeria,BEL,Belgium,143790.652,8756977.272,False
+2023,importer_reported,clinker,252310,DZA,Algeria,BRA,Brazil,507956.0,30925368.0,False
+2023,importer_reported,clinker,252310,DZA,Algeria,CMR,Cameroon,333460.9,20665470.407,False
+2023,importer_reported,clinker,252310,AGO,Angola,CMR,Cameroon,28873.1,2540278.491,False
+2023,importer_reported,clinker,252310,DZA,Algeria,COL,Colombia,273674.26,18061489.85,False
+2023,importer_reported,clinker,252310,DZA,Algeria,HRV,Croatia,14489.0,952124.0,False
+2023,importer_reported,clinker,252310,DZA,Algeria,BEN,Benin,77430.0,4467192.219,False
+2023,importer_reported,clinker,252310,DZA,Algeria,DOM,Dominican Rep.,785316.0,51869440.813,False
+2023,importer_reported,clinker,252310,AGO,Angola,COD,Dem. Rep. of the Congo,18.2,2070.81,False
+2023,importer_reported,grey cement,252329,AGO,Angola,COD,Dem. Rep. of the Congo,216.0,21435.62,False
+2023,importer_reported,grey cement,252329,BDI,Burundi,COD,Dem. Rep. of the Congo,4997.4,720228.33,False
+2023,importer_reported,clinker,252310,CMR,Cameroon,CAF,Central African Rep.,364.0,28721.119,False
+2023,importer_reported,grey cement,252329,CMR,Cameroon,CAF,Central African Rep.,5070.73,687112.04,False
+2023,importer_reported,clinker,252310,DZA,Algeria,FRA,France,741808.024,63521687.078,False
+2023,importer_reported,clinker,252310,DZA,Algeria,GMB,Gambia,36750.0,442211.357,False
+2023,importer_reported,grey cement,252329,DZA,Algeria,FRA,France,23.739,3108.46,False
+2023,importer_reported,grey cement,252329,DZA,Algeria,GMB,Gambia,49435.0,2436234.03,False
+2023,importer_reported,grey cement,252329,CMR,Cameroon,FRA,France,0.11,523.347,False
+2023,importer_reported,clinker,252310,DZA,Algeria,DEU,Germany,57453.04,3386727.457,False
+2023,importer_reported,clinker,252310,DZA,Algeria,GHA,Ghana,453010.989,28580833.2,False
+2023,importer_reported,clinker,252310,DZA,Algeria,GRC,Greece,0.018,173.003,False
+2023,importer_reported,grey cement,252329,DZA,Algeria,GHA,Ghana,171430.0,12590202.721,False
+2023,importer_reported,clinker,252310,AGO,Angola,GHA,Ghana,319749.0,17925448.903,False
+2023,importer_reported,grey cement,252329,CMR,Cameroon,GHA,Ghana,0.227,1058.414,False
+2023,importer_reported,clinker,252310,DZA,Algeria,IRL,Ireland,48715.0,2982227.518,False
+2023,importer_reported,clinker,252310,DZA,Algeria,ITA,Italy,646113.23,39262243.291,False
+2023,importer_reported,clinker,252310,DZA,Algeria,CIV,Côte d'Ivoire,967979.873,58236174.272,False
+2023,importer_reported,clinker,252310,DZA,Algeria,LBN,Lebanon,12369.048991,841283.0,True
+2023,importer_reported,clinker,252310,DZA,Algeria,LBR,Liberia,29051.0,2197118.89,False
+2023,importer_reported,clinker,252310,DZA,Algeria,MLI,Mali,24990.8,1854243.223,False
+2023,importer_reported,clinker,252310,DZA,Algeria,MLT,Malta,0.035,114.614,False
+2023,importer_reported,clinker,252310,DZA,Algeria,MRT,Mauritania,719179.3,43681932.95,False
+2023,importer_reported,grey cement,252329,DZA,Algeria,LVA,Latvia,6.0,1715.973,False
+2023,importer_reported,grey cement,252329,DZA,Algeria,MRT,Mauritania,4279.55,433112.694,False
+2023,importer_reported,clinker,252310,DZA,Algeria,NER,Niger,3492.0,394050.181,False
+2023,importer_reported,clinker,252310,DZA,Algeria,PRT,Portugal,69493.0,4157277.809,False
+2023,importer_reported,clinker,252310,DZA,Algeria,SEN,Senegal,177305.7,10051420.95,False
+2023,importer_reported,grey cement,252329,DZA,Algeria,NER,Niger,26156.05,2950307.863,False
+2023,importer_reported,grey cement,252329,DZA,Algeria,POL,Poland,25644.39,2756712.0,False
+2023,importer_reported,grey cement,252329,DZA,Algeria,PRT,Portugal,51.273,5105.75,False
+2023,importer_reported,grey cement,252329,AGO,Angola,PRT,Portugal,14.091,1309.416,False
+2023,importer_reported,grey cement,252329,AGO,Angola,STP,Sao Tome and Principe,22983.4333,3177259.029,False
+2023,importer_reported,grey cement,252329,BWA,Botswana,NAM,Namibia,1.75,217.624,False
+2023,importer_reported,grey cement,252329,CPV,Cabo Verde,PRT,Portugal,0.067,181.653,False
+2023,importer_reported,clinker,252310,AGO,Angola,ZAF,South Africa,0.051,31.382,False
+2023,importer_reported,grey cement,252329,AGO,Angola,ZAF,South Africa,0.062,31.382,False
+2023,importer_reported,grey cement,252329,BWA,Botswana,ZAF,South Africa,32.0,2167.993,False
+2023,importer_reported,grey cement,252329,BWA,Botswana,ZWE,Zimbabwe,496.55,61495.7,False
+2023,importer_reported,clinker,252310,DZA,Algeria,TGO,Togo,45758.2,1697787.311,False
+2023,importer_reported,clinker,252310,DZA,Algeria,TUN,Tunisia,173513.0,5463258.281,False
+2023,importer_reported,grey cement,252329,DZA,Algeria,TUN,Tunisia,1450.0,105802.989,False
+2023,importer_reported,clinker,252310,AGO,Angola,TGO,Togo,29600.0,1943407.035,False
+2023,importer_reported,clinker,252310,DZA,Algeria,TUR,Türkiye,33007.135,1806969.0,False
+2023,importer_reported,clinker,252310,DZA,Algeria,GBR,United Kingdom,59767.8,4847381.45,False
+2023,importer_reported,clinker,252310,DZA,Algeria,USA,USA,233285.0,16175684.0,False
+2023,importer_reported,clinker,252310,DZA,Algeria,BFA,Burkina Faso,288296.37,21147086.697,False
+2023,importer_reported,grey cement,252329,DZA,Algeria,USA,USA,532150.0,53279551.0,False
+2023,importer_reported,clinker,252310,AGO,Angola,BFA,Burkina Faso,56627.08,4956475.54,False
+2023,exporter_reported,clinker,252310,COG,Congo,CMR,Cameroon,84103.0,6191134.709,False
+2023,exporter_reported,clinker,252310,COG,Congo,CIV,Côte d'Ivoire,0.0207,19.787,False
+2023,exporter_reported,clinker,252310,COD,Dem. Rep. of the Congo,BDI,Burundi,3000.0,355981.102,False
+2023,exporter_reported,clinker,252310,COD,Dem. Rep. of the Congo,RWA,Rwanda,67200.0,8912308.613,False
+2023,exporter_reported,clinker,252310,BEN,Benin,FRA,France,0.163,3.585,False
+2023,exporter_reported,grey cement,252329,COG,Congo,AGO,Angola,169385.0,18210541.28,False
+2023,exporter_reported,grey cement,252329,COG,Congo,CAF,Central African Rep.,57430.3,6642907.404,False
+2023,exporter_reported,grey cement,252329,COG,Congo,TCD,Chad,812.0,62682.894,False
+2023,exporter_reported,grey cement,252329,COG,Congo,COD,Dem. Rep. of the Congo,61355.0,6347231.783,False
+2023,exporter_reported,grey cement,252329,COD,Dem. Rep. of the Congo,BDI,Burundi,4250.0,605196.529,False
+2023,exporter_reported,grey cement,252329,COD,Dem. Rep. of the Congo,ZAF,South Africa,0.03,6.178,False
+2023,exporter_reported,grey cement,252329,COD,Dem. Rep. of the Congo,TZA,United Rep. of Tanzania,80.0,15860.846,False
+2023,exporter_reported,grey cement,252329,COD,Dem. Rep. of the Congo,USA,USA,0.6,4875.126,False
+2023,exporter_reported,grey cement,252329,BEN,Benin,COG,Congo,1.064,182.97,False
+2023,exporter_reported,grey cement,252329,BEN,Benin,CIV,Côte d'Ivoire,5.1,119.069,False
+2023,exporter_reported,grey cement,252329,BEN,Benin,TGO,Togo,15470.0,1131632.651,False
+2023,importer_reported,clinker,252310,COG,Congo,CMR,Cameroon,84159.1,7245507.868,False
+2023,importer_reported,grey cement,252329,COG,Congo,AGO,Angola,62900.15,1245562.43,False
+2023,importer_reported,grey cement,252329,COD,Dem. Rep. of the Congo,AGO,Angola,0.03,181.91,False
+2023,importer_reported,grey cement,252329,COD,Dem. Rep. of the Congo,BDI,Burundi,2704.0,279585.22,False
+2023,importer_reported,clinker,252310,BEN,Benin,AUT,Austria,0.018,2.163,False
+2023,importer_reported,clinker,252310,COG,Congo,CAF,Central African Rep.,2192.74,291999.125,False
+2023,importer_reported,grey cement,252329,COG,Congo,CAF,Central African Rep.,15939.464541,1447029.929,True
+2023,importer_reported,grey cement,252329,COG,Congo,CHN,China,0.37,800.0,False
+2023,importer_reported,grey cement,252329,COG,Congo,COD,Dem. Rep. of the Congo,5020.0,388334.02,False
+2023,importer_reported,clinker,252310,COD,Dem. Rep. of the Congo,CAF,Central African Rep.,51.5,5310.084,False
+2023,importer_reported,grey cement,252329,COD,Dem. Rep. of the Congo,CAF,Central African Rep.,30.0,2666.794,False
+2023,importer_reported,clinker,252310,BEN,Benin,FRA,France,1.761,2890.399,False
+2023,importer_reported,grey cement,252329,BEN,Benin,FRA,France,0.085,1210.239,False
+2023,importer_reported,clinker,252310,BEN,Benin,DEU,Germany,4.632,1525.61,False
+2023,importer_reported,clinker,252310,COD,Dem. Rep. of the Congo,RWA,Rwanda,940.0,130318.622,False
+2023,importer_reported,grey cement,252329,BEN,Benin,NER,Niger,80.1,11625.535,False
+2023,importer_reported,grey cement,252329,COG,Congo,ZAF,South Africa,0.0038,15.501,False
+2023,importer_reported,grey cement,252329,COD,Dem. Rep. of the Congo,ZAF,South Africa,0.03,6.07,False
+2023,importer_reported,grey cement,252329,BEN,Benin,TGO,Togo,1825.0,104027.291,False
+2023,importer_reported,grey cement,252329,COD,Dem. Rep. of the Congo,TZA,United Rep. of Tanzania,0.5,62.13,False
+2023,importer_reported,clinker,252310,BEN,Benin,BFA,Burkina Faso,10447.2,1251026.781,False
+2023,exporter_reported,grey cement,252329,ETH,Ethiopia,KEN,Kenya,572.0,78209.71,False
+2023,exporter_reported,grey cement,252329,DJI,Djibouti,ETH,Ethiopia,40.0,4006.424,False
+2023,importer_reported,clinker,252310,ETH,Ethiopia,CMR,Cameroon,0.011,229.606,False
+2023,importer_reported,grey cement,252329,DJI,Djibouti,ETH,Ethiopia,40.0,5154.371,False
+2023,importer_reported,grey cement,252329,GNQ,Equatorial Guinea,STP,Sao Tome and Principe,3.3345,858.643,False
+2023,importer_reported,grey cement,252329,ERI,Eritrea,ZAF,South Africa,0.01551,10.135,False
+2023,exporter_reported,clinker,252310,GHA,Ghana,GIN,Guinea,0.01,549.93,False
+2023,exporter_reported,clinker,252310,GHA,Ghana,BFA,Burkina Faso,50000.0,3452577.488,False
+2023,exporter_reported,grey cement,252329,GHA,Ghana,DEU,Germany,0.193,167.666,False
+2023,exporter_reported,grey cement,252329,GHA,Ghana,TGO,Togo,220.0,19672.176,False
+2023,exporter_reported,clinker,252310,CIV,Côte d'Ivoire,FRA,France,0.5,66.034,False
+2023,exporter_reported,clinker,252310,CIV,Côte d'Ivoire,ITA,Italy,0.009,70.581,False
+2023,exporter_reported,clinker,252310,KEN,Kenya,RWA,Rwanda,300.0,23925.111,False
+2023,exporter_reported,clinker,252310,KEN,Kenya,SSD,South Sudan,12.0,2298.804,False
+2023,exporter_reported,clinker,252310,KEN,Kenya,UGA,Uganda,1923996.54,111262112.856,False
+2023,exporter_reported,clinker,252310,KEN,Kenya,TZA,United Rep. of Tanzania,16630.2,1117139.795,False
+2023,exporter_reported,clinker,252310,LSO,Lesotho,ZAF,South Africa,0.05,12.444,False
+2023,exporter_reported,grey cement,252329,CIV,Côte d'Ivoire,BEN,Benin,1296.24,260759.653,False
+2023,exporter_reported,grey cement,252329,CIV,Côte d'Ivoire,FRA,France,0.075,227.837,False
+2023,exporter_reported,grey cement,252329,CIV,Côte d'Ivoire,GAB,Gabon,2.935,13128.527,False
+2023,exporter_reported,grey cement,252329,CIV,Côte d'Ivoire,GHA,Ghana,15370.061,1980964.794,False
+2023,exporter_reported,grey cement,252329,CIV,Côte d'Ivoire,GIN,Guinea,30.0,4124.605,False
+2023,exporter_reported,grey cement,252329,CIV,Côte d'Ivoire,LBR,Liberia,7302.0,992768.203,False
+2023,exporter_reported,grey cement,252329,CIV,Côte d'Ivoire,MLI,Mali,200247.905,20884835.723,False
+2023,exporter_reported,grey cement,252329,CIV,Côte d'Ivoire,PRT,Portugal,0.11,2.164,False
+2023,exporter_reported,grey cement,252329,CIV,Côte d'Ivoire,X2 ,Free Zones,331.65,53831.314,False
+2023,exporter_reported,grey cement,252329,CIV,Côte d'Ivoire,BFA,Burkina Faso,0.338,111.313,False
+2023,exporter_reported,grey cement,252329,KEN,Kenya,BDI,Burundi,4525.5,562282.5,False
+2023,exporter_reported,grey cement,252329,KEN,Kenya,COM,Comoros,54.0,4854.083,False
+2023,exporter_reported,grey cement,252329,KEN,Kenya,COD,Dem. Rep. of the Congo,46324.5,3820362.941,False
+2023,exporter_reported,grey cement,252329,KEN,Kenya,ETH,Ethiopia,236.21,20118.376,False
+2023,exporter_reported,grey cement,252329,KEN,Kenya,RWA,Rwanda,40688.0,3411343.782,False
+2023,exporter_reported,grey cement,252329,KEN,Kenya,SSD,South Sudan,171236.9,18340417.424,False
+2023,exporter_reported,grey cement,252329,KEN,Kenya,ARE,United Arab Emirates,0.06,1.625,False
+2023,exporter_reported,grey cement,252329,KEN,Kenya,UGA,Uganda,87387.5,7443866.018,False
+2023,exporter_reported,grey cement,252329,KEN,Kenya,TZA,United Rep. of Tanzania,97529.14,8311329.832,False
+2023,exporter_reported,grey cement,252329,LSO,Lesotho,ZAF,South Africa,1.021889,1995.086,True
+2023,importer_reported,grey cement,252329,KEN,Kenya,BDI,Burundi,4525.5,653335.705,False
+2023,importer_reported,grey cement,252329,GIN,Guinea,CHN,China,33.452243,2422.0,True
+2023,importer_reported,grey cement,252329,KEN,Kenya,COD,Dem. Rep. of the Congo,89533.95,7409877.09,False
+2023,importer_reported,grey cement,252329,GHA,Ghana,FRA,France,0.09,133.017,False
+2023,importer_reported,grey cement,252329,CIV,Côte d'Ivoire,FRA,France,0.009,54.515,False
+2023,importer_reported,grey cement,252329,CIV,Côte d'Ivoire,GAB,Gabon,3.156,13246.777,False
+2023,importer_reported,grey cement,252329,KEN,Kenya,ETH,Ethiopia,239.705,43902.45,False
+2023,importer_reported,clinker,252310,CIV,Côte d'Ivoire,GHA,Ghana,18625.0,1171349.45,False
+2023,importer_reported,grey cement,252329,CIV,Côte d'Ivoire,GHA,Ghana,14645.0,2161524.533,False
+2023,importer_reported,clinker,252310,GIN,Guinea,MLI,Mali,28334.6,2859461.113,False
+2023,importer_reported,grey cement,252329,CIV,Côte d'Ivoire,MLI,Mali,163779.0,20949087.716,False
+2023,importer_reported,grey cement,252329,KEN,Kenya,MWI,Malawi,0.0,612.48,False
+2023,importer_reported,clinker,252310,KEN,Kenya,RWA,Rwanda,1389.15,117581.931,False
+2023,importer_reported,grey cement,252329,KEN,Kenya,RWA,Rwanda,42173.7,5208240.97,False
+2023,importer_reported,clinker,252310,GHA,Ghana,ZAF,South Africa,0.3,3.089,False
+2023,importer_reported,clinker,252310,LSO,Lesotho,ZAF,South Africa,0.05,12.466,False
+2023,importer_reported,grey cement,252329,LSO,Lesotho,ZAF,South Africa,2.951,114.633,False
+2023,importer_reported,grey cement,252329,GHA,Ghana,TGO,Togo,442.43,16792.082,False
+2023,importer_reported,grey cement,252329,GIN,Guinea,ARE,United Arab Emirates,0.0,3673.892,False
+2023,importer_reported,grey cement,252329,KEN,Kenya,ARE,United Arab Emirates,0.08675,280.871,False
+2023,importer_reported,clinker,252310,GHA,Ghana,BFA,Burkina Faso,37475.32,5312612.67,False
+2023,importer_reported,grey cement,252329,GHA,Ghana,BFA,Burkina Faso,11.09,645.431,False
+2023,importer_reported,grey cement,252329,CIV,Côte d'Ivoire,TUR,Türkiye,0.005,3.0,False
+2023,importer_reported,clinker,252310,KEN,Kenya,UGA,Uganda,1912920.0,112551977.74,False
+2023,importer_reported,clinker,252310,KEN,Kenya,TZA,United Rep. of Tanzania,16010.0,1078681.02,False
+2023,importer_reported,grey cement,252329,KEN,Kenya,UGA,Uganda,107936.7,8810470.38,False
+2023,importer_reported,grey cement,252329,KEN,Kenya,TZA,United Rep. of Tanzania,101624.268402,7958738.13,True
+2023,exporter_reported,grey cement,252329,MWI,Malawi,ZAF,South Africa,0.01,1.43,False
+2023,importer_reported,grey cement,252329,MDG,Madagascar,ZAF,South Africa,0.04597,76.205,False
+2023,importer_reported,grey cement,252329,MWI,Malawi,ZAF,South Africa,0.0106,0.976,False
+2023,exporter_reported,grey cement,252329,MUS,Mauritius,FRA,France,3.0,132.546,False
+2023,exporter_reported,grey cement,252329,MUS,Mauritius,ARE,United Arab Emirates,0.828,36.561,False
+2023,exporter_reported,clinker,252310,MAR,Morocco,AUT,Austria,0.027,109.165,False
+2023,exporter_reported,clinker,252310,MAR,Morocco,BEL,Belgium,14340.0,703603.557,False
+2023,exporter_reported,clinker,252310,MAR,Morocco,BRA,Brazil,37010.0,1492845.594,False
+2023,exporter_reported,clinker,252310,MAR,Morocco,CMR,Cameroon,115182.5,5431405.819,False
+2023,exporter_reported,clinker,252310,MAR,Morocco,COL,Colombia,178253.7,8156233.258,False
+2023,exporter_reported,clinker,252310,MAR,Morocco,BEN,Benin,37500.0,1628188.721,False
+2023,exporter_reported,clinker,252310,MAR,Morocco,FRA,France,347049.1,22670432.443,False
+2023,exporter_reported,clinker,252310,MAR,Morocco,GHA,Ghana,38205.5,1798462.466,False
+2023,exporter_reported,clinker,252310,MAR,Morocco,GIN,Guinea,474850.6,21578525.537,False
+2023,exporter_reported,clinker,252310,MAR,Morocco,IRL,Ireland,8460.49,396711.642,False
+2023,exporter_reported,clinker,252310,MAR,Morocco,CIV,Côte d'Ivoire,395341.8,19275965.765,False
+2023,exporter_reported,clinker,252310,MAR,Morocco,MLI,Mali,79782.9,3483920.415,False
+2023,exporter_reported,clinker,252310,MAR,Morocco,MRT,Mauritania,129770.22,5827384.396,False
+2023,exporter_reported,clinker,252310,MAR,Morocco,ESP,Spain,0.102,567.442,False
+2023,exporter_reported,clinker,252310,MAR,Morocco,TGO,Togo,212441.9,8877566.894,False
+2023,exporter_reported,clinker,252310,MAR,Morocco,TUR,Türkiye,0.05307,29.216,False
+2023,exporter_reported,clinker,252310,NAM,Namibia,AGO,Angola,0.195,1157.867,False
+2023,exporter_reported,clinker,252310,NAM,Namibia,BWA,Botswana,13086.017199999998,1913350.734,False
+2023,exporter_reported,clinker,252310,NAM,Namibia,CHN,China,0.00025,0.536,False
+2023,exporter_reported,clinker,252310,NAM,Namibia,DEU,Germany,0.025,5.356,False
+2023,exporter_reported,clinker,252310,NAM,Namibia,PAK,Pakistan,0.0005,0.054,False
+2023,exporter_reported,clinker,252310,NAM,Namibia,ZAF,South Africa,142.2834,9599.041,False
+2023,exporter_reported,clinker,252310,NAM,Namibia,ZWE,Zimbabwe,2881.69,268685.179,False
+2023,exporter_reported,clinker,252310,NAM,Namibia,CHE,Switzerland,0.009,5.356,False
+2023,exporter_reported,clinker,252310,NAM,Namibia,ZMB,Zambia,32.0,1744.291,False
+2023,exporter_reported,clinker,252310,NER,Niger,BFA,Burkina Faso,3303.0,164775.438,False
+2023,exporter_reported,clinker,252310,NGA,Nigeria,CMR,Cameroon,197620.0,13831610.185,False
+2023,exporter_reported,clinker,252310,NGA,Nigeria,GHA,Ghana,53000.0,2548150.897,False
+2023,exporter_reported,grey cement,252329,MAR,Morocco,FRA,France,0.071,109.165,False
+2023,exporter_reported,grey cement,252329,MAR,Morocco,GMB,Gambia,47588.8,2566854.133,False
+2023,exporter_reported,grey cement,252329,MAR,Morocco,MRT,Mauritania,2.495,2724.197,False
+2023,exporter_reported,grey cement,252329,MAR,Morocco,NER,Niger,0.003,63.075,False
+2023,exporter_reported,grey cement,252329,MAR,Morocco,RUS,Russian Federation,0.3,101.96,False
+2023,exporter_reported,grey cement,252329,MAR,Morocco,ZAF,South Africa,0.2,564.777,False
+2023,exporter_reported,grey cement,252329,MOZ,Mozambique,NGA,Nigeria,1350.0,1383000.0,False
+2023,exporter_reported,grey cement,252329,MOZ,Mozambique,ZAF,South Africa,17998.24,1416000.0,False
+2023,exporter_reported,grey cement,252329,MOZ,Mozambique,SWZ,Eswatini,71960.0,4565000.0,False
+2023,exporter_reported,grey cement,252329,NAM,Namibia,AND,Andorra,18.0,1369.027,False
+2023,exporter_reported,grey cement,252329,NAM,Namibia,AGO,Angola,474.461,107184.889,False
+2023,exporter_reported,grey cement,252329,NAM,Namibia,BWA,Botswana,6948.39,8622020.524,False
+2023,exporter_reported,grey cement,252329,NAM,Namibia,IRL,Ireland,0.02,8.623,False
+2023,exporter_reported,grey cement,252329,NAM,Namibia,LSO,Lesotho,144.0,33015.179,False
+2023,exporter_reported,grey cement,252329,NAM,Namibia,LTU,Lithuania,0.1,15.426,False
+2023,exporter_reported,grey cement,252329,NAM,Namibia,ZAF,South Africa,5366.05342,2568727.871,False
+2023,exporter_reported,grey cement,252329,NAM,Namibia,ZWE,Zimbabwe,30.0,29543.018,False
+2023,exporter_reported,grey cement,252329,NAM,Namibia,GBR,United Kingdom,0.32,57.036,False
+2023,exporter_reported,grey cement,252329,NAM,Namibia,ZMB,Zambia,114.86,7675.529,False
+2023,exporter_reported,grey cement,252329,NGA,Nigeria,NER,Niger,317980.0,23549505.03,False
+2023,exporter_reported,grey cement,252329,NGA,Nigeria,TGO,Togo,206106.0,16232827.104,False
+2023,importer_reported,clinker,252310,MUS,Mauritius,BEL,Belgium,0.00529,1.081,False
+2023,importer_reported,clinker,252310,MAR,Morocco,AUT,Austria,0.0,2352.841,False
+2023,importer_reported,clinker,252310,MAR,Morocco,BEL,Belgium,14358.743,1141972.122,False
+2023,importer_reported,clinker,252310,MAR,Morocco,BRA,Brazil,37010.0,2238144.0,False
+2023,importer_reported,clinker,252310,MAR,Morocco,CMR,Cameroon,200031.0,12611229.003,False
+2023,importer_reported,clinker,252310,NAM,Namibia,AGO,Angola,0.0,85.07,False
+2023,importer_reported,clinker,252310,NAM,Namibia,BWA,Botswana,15092.71,1082534.568,False
+2023,importer_reported,grey cement,252329,NAM,Namibia,AGO,Angola,1154.687,109406.89,False
+2023,importer_reported,grey cement,252329,NAM,Namibia,BWA,Botswana,99266.29,9527920.785,False
+2023,importer_reported,clinker,252310,NGA,Nigeria,CMR,Cameroon,170202.0,13080183.145,False
+2023,importer_reported,grey cement,252329,NGA,Nigeria,CMR,Cameroon,0.2,270.989,False
+2023,importer_reported,clinker,252310,MAR,Morocco,COL,Colombia,146315.539,9991726.22,False
+2023,importer_reported,clinker,252310,MAR,Morocco,BEN,Benin,37500.0,1911650.735,False
+2023,importer_reported,grey cement,252329,MAR,Morocco,COG,Congo,31.983,12435.16,False
+2023,importer_reported,grey cement,252329,MOZ,Mozambique,CHN,China,1.0,322.0,False
+2023,importer_reported,grey cement,252329,NER,Niger,CHN,China,0.015,269.0,False
+2023,importer_reported,grey cement,252329,NGA,Nigeria,BEN,Benin,4.736,1041.237,False
+2023,importer_reported,grey cement,252329,MUS,Mauritius,FRA,France,0.0,30.529,False
+2023,importer_reported,clinker,252310,MAR,Morocco,FRA,France,340949.0,23176525.146,False
+2023,importer_reported,grey cement,252329,MAR,Morocco,FRA,France,0.207197,28.348,True
+2023,importer_reported,grey cement,252329,MAR,Morocco,GAB,Gabon,0.005,5.397,False
+2023,importer_reported,grey cement,252329,MAR,Morocco,GMB,Gambia,49179.169326999996,2831850.14,True
+2023,importer_reported,clinker,252310,MAR,Morocco,GHA,Ghana,38205.539,2462918.602,False
+2023,importer_reported,clinker,252310,NGA,Nigeria,GHA,Ghana,53000.0,3233006.685,False
+2023,importer_reported,grey cement,252329,NGA,Nigeria,GHA,Ghana,9.25,927.03,False
+2023,importer_reported,clinker,252310,MAR,Morocco,IRL,Ireland,8460.49,610346.942,False
+2023,importer_reported,clinker,252310,MAR,Morocco,CIV,Côte d'Ivoire,395341.74,23171729.544,False
+2023,importer_reported,clinker,252310,MAR,Morocco,MRT,Mauritania,104251.32,8099282.503,False
+2023,importer_reported,grey cement,252329,MAR,Morocco,MLI,Mali,0.052,256.583,False
+2023,importer_reported,grey cement,252329,MAR,Morocco,MRT,Mauritania,249.0,29931.206,False
+2023,importer_reported,grey cement,252329,MOZ,Mozambique,MWI,Malawi,2701.4,469077.8,False
+2023,importer_reported,grey cement,252329,MOZ,Mozambique,MAR,Morocco,0.034,170.361,False
+2023,importer_reported,clinker,252310,NGA,Nigeria,NER,Niger,19.5,644.051,False
+2023,importer_reported,grey cement,252329,NGA,Nigeria,NER,Niger,291723.025,32681810.436,False
+2023,importer_reported,grey cement,252329,MUS,Mauritius,SYC,Seychelles,428.97,48972.422,False
+2023,importer_reported,grey cement,252329,MOZ,Mozambique,ZAF,South Africa,24778.2,1298519.4,False
+2023,importer_reported,grey cement,252329,MOZ,Mozambique,ZWE,Zimbabwe,129.5,28284.4,False
+2023,importer_reported,clinker,252310,NAM,Namibia,ZAF,South Africa,0.0391,8.13,False
+2023,importer_reported,clinker,252310,NAM,Namibia,ZWE,Zimbabwe,3845.1,447719.55,False
+2023,importer_reported,grey cement,252329,NAM,Namibia,ZAF,South Africa,32070.02236,2655823.226,False
+2023,importer_reported,grey cement,252329,NGA,Nigeria,ZAF,South Africa,0.073,29.376,False
+2023,importer_reported,grey cement,252329,MUS,Mauritius,ARE,United Arab Emirates,0.3,515.496,False
+2023,importer_reported,clinker,252310,MAR,Morocco,TGO,Togo,20198.2,1379083.24,False
+2023,importer_reported,grey cement,252329,MOZ,Mozambique,SWZ,Eswatini,112124.8,8630587.04,False
+2023,importer_reported,grey cement,252329,NGA,Nigeria,TGO,Togo,223000.0,12604764.959,False
+2023,importer_reported,clinker,252310,MAR,Morocco,TUR,Türkiye,0.54,395.0,False
+2023,importer_reported,clinker,252310,MAR,Morocco,BFA,Burkina Faso,19936.24,2155028.675,False
+2023,importer_reported,grey cement,252329,MAR,Morocco,TUR,Türkiye,54.011,23380.0,False
+2023,importer_reported,grey cement,252329,NAM,Namibia,ZMB,Zambia,64.0,5648.273,False
+2023,exporter_reported,clinker,252310,RWA,Rwanda,COD,Dem. Rep. of the Congo,0.8,329.991,False
+2023,exporter_reported,clinker,252310,SEN,Senegal,IND,India,0.096,498.321,False
+2023,exporter_reported,grey cement,252329,RWA,Rwanda,BDI,Burundi,250.0,24168.495,False
+2023,exporter_reported,grey cement,252329,RWA,Rwanda,COG,Congo,136832.9,25038252.064,False
+2023,exporter_reported,grey cement,252329,RWA,Rwanda,COD,Dem. Rep. of the Congo,141585.46,23773713.143,False
+2023,exporter_reported,grey cement,252329,RWA,Rwanda,USA,USA,0.205,46.502,False
+2023,exporter_reported,grey cement,252329,SEN,Senegal,FRA,France,0.07,4.047,False
+2023,exporter_reported,grey cement,252329,SEN,Senegal,GMB,Gambia,729643.4,58677544.268,False
+2023,exporter_reported,grey cement,252329,SEN,Senegal,GIN,Guinea,4297.0,341599.604,False
+2023,exporter_reported,grey cement,252329,SEN,Senegal,MLI,Mali,1380323.4,113618872.425,False
+2023,exporter_reported,grey cement,252329,SEN,Senegal,MRT,Mauritania,20500.0,1622808.804,False
+2023,exporter_reported,grey cement,252329,SEN,Senegal,PRT,Portugal,0.72,97.362,False
+2023,exporter_reported,grey cement,252329,SEN,Senegal,GNB,Guinea-Bissau,12019.22,997926.978,False
+2023,exporter_reported,grey cement,252329,SEN,Senegal,ARE,United Arab Emirates,0.08,23.536,False
+2023,exporter_reported,grey cement,252329,SEN,Senegal,GBR,United Kingdom,1335.5,108504.559,False
+2023,importer_reported,grey cement,252329,RWA,Rwanda,BDI,Burundi,330.0,29840.966,False
+2023,importer_reported,clinker,252310,RWA,Rwanda,COD,Dem. Rep. of the Congo,222.0,13701.62,False
+2023,importer_reported,grey cement,252329,RWA,Rwanda,COD,Dem. Rep. of the Congo,6902.0,702492.47,False
+2023,importer_reported,clinker,252310,SEN,Senegal,FRA,France,0.135,510.263,False
+2023,importer_reported,clinker,252310,SEN,Senegal,GMB,Gambia,81.646,3105.6,False
+2023,importer_reported,grey cement,252329,SEN,Senegal,GMB,Gambia,126915.7,6632919.984,False
+2023,importer_reported,clinker,252310,SEN,Senegal,MLI,Mali,3557.01,222517.81,False
+2023,importer_reported,grey cement,252329,SEN,Senegal,MLI,Mali,1136240.0,116713433.12,False
+2023,importer_reported,grey cement,252329,SEN,Senegal,MRT,Mauritania,12.0,1329.561,False
+2023,importer_reported,grey cement,252329,SLE,Sierra Leone,MDV,Maldives,0.25,68.164,False
+2023,exporter_reported,clinker,252310,ZAF,South Africa,BWA,Botswana,367.8753,22209.571,False
+2023,exporter_reported,clinker,252310,ZAF,South Africa,DEU,Germany,988.99,203665.651,False
+2023,exporter_reported,clinker,252310,ZAF,South Africa,KEN,Kenya,0.24624000000000001,2113.793,False
+2023,exporter_reported,clinker,252310,ZAF,South Africa,LSO,Lesotho,51296.46,3823083.17,False
+2023,exporter_reported,clinker,252310,ZAF,South Africa,MDG,Madagascar,19.0,15403.97,False
+2023,exporter_reported,clinker,252310,ZAF,South Africa,MOZ,Mozambique,0.02,113.44,False
+2023,exporter_reported,clinker,252310,ZAF,South Africa,NAM,Namibia,35.80164,2802.673,False
+2023,exporter_reported,clinker,252310,ZAF,South Africa,SHN,Saint Helena,181.8,24972.298,False
+2023,exporter_reported,clinker,252310,ZAF,South Africa,ZWE,Zimbabwe,95058.132,8448131.771,False
+2023,exporter_reported,clinker,252310,ZAF,South Africa,SWZ,Eswatini,22433.49,1490321.74,False
+2023,exporter_reported,clinker,252310,ZAF,South Africa,UGA,Uganda,0.23445,1999.974,False
+2023,exporter_reported,clinker,252310,ZAF,South Africa,X1 ,Bunkers,3.697,828.986,False
+2023,exporter_reported,clinker,252310,ZAF,South Africa,ZMB,Zambia,3.24823,3573.232,False
+2023,exporter_reported,clinker,252310,ZWE,Zimbabwe,DEU,Germany,0.0002,0.99,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,AGO,Angola,3.0075,1684.693,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,AUS,Australia,3.723,1462.799,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,BWA,Botswana,485257.05,33300646.547,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,BRA,Brazil,310.695,36752.901,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,CHN,China,0.12,5.42,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,COD,Dem. Rep. of the Congo,1583.54,177994.663,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,ETH,Ethiopia,2.1317399999999997,471.267,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,FRA,France,8.0,4324.008,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,DEU,Germany,0.00272,7.046,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,GHA,Ghana,3.68893,6942.13,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,GIN,Guinea,1.787,1234.455,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,CIV,Côte d'Ivoire,0.12516,779.827,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,LSO,Lesotho,184435.32,17082265.85,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,MWI,Malawi,5.4400699999999995,5939.759,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,MOZ,Mozambique,1829.3256000000001,169603.934,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,OMN,Oman,14.0,5865.505,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,NAM,Namibia,264.17037,171260.498,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,NGA,Nigeria,0.03771,285.958,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,PER,Peru,0.031010000000000003,0.759,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,SHN,Saint Helena,540.0,61962.703,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,SYC,Seychelles,66.855,44357.841,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,SLE,Sierra Leone,0.06139,415.767,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,ZWE,Zimbabwe,844.1303800000001,99773.91,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,ESP,Spain,1.33,300.917,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,SWZ,Eswatini,154486.41,12452984.785,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,UKR,Ukraine,0.032850000000000004,263.574,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,GBR,United Kingdom,0.2,157.179,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,TZA,United Rep. of Tanzania,17.745,29898.412,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,X1 ,Bunkers,9.287,2376.229,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,XX ,Special Categories,159.375,40453.448,False
+2023,exporter_reported,grey cement,252329,ZAF,South Africa,ZMB,Zambia,372.5892,103478.739,False
+2023,exporter_reported,grey cement,252329,ZWE,Zimbabwe,MOZ,Mozambique,120.0,26207.97,False
+2023,importer_reported,clinker,252310,ZAF,South Africa,BEL,Belgium,107.3978,27218.753,False
+2023,importer_reported,clinker,252310,ZAF,South Africa,BWA,Botswana,513.34,42687.577,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,AGO,Angola,0.509,5340.16,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,BWA,Botswana,578505.83876,45193538.207,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,CHN,China,0.196,12.0,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,COD,Dem. Rep. of the Congo,1378.7615859999999,433420.97,True
+2023,importer_reported,grey cement,252329,ZAF,South Africa,ETH,Ethiopia,0.08826,474.566,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,FRA,France,5.167,675.989,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,GHA,Ghana,2.013,5080.126,False
+2023,importer_reported,clinker,252310,ZAF,South Africa,KOR,Rep. of Korea,0.002805,26.0,False
+2023,importer_reported,clinker,252310,ZAF,South Africa,LSO,Lesotho,66516.17,6282164.693,False
+2023,importer_reported,clinker,252310,ZAF,South Africa,MDG,Madagascar,20.05727,17813.124,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,CIV,Côte d'Ivoire,0.177,274.694,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,LSO,Lesotho,126918.91,15368977.415,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,MWI,Malawi,2.48,4354.96,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,MDV,Maldives,0.05,109.969,False
+2023,importer_reported,clinker,252310,ZAF,South Africa,MOZ,Mozambique,1.4,1000.0,False
+2023,importer_reported,clinker,252310,ZAF,South Africa,NAM,Namibia,0.7066399999999999,917.856,False
+2023,importer_reported,clinker,252310,ZAF,South Africa,NLD,Netherlands,657.845,181630.422,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,MOZ,Mozambique,598.895,125000.0,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,NAM,Namibia,98.86810000000001,40320.227,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,PER,Peru,17.357486,1485.62,True
+2023,importer_reported,grey cement,252329,ZAF,South Africa,RWA,Rwanda,105.57585,12592.424,False
+2023,importer_reported,clinker,252310,ZAF,South Africa,ZWE,Zimbabwe,95252.24,8932002.8,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,SYC,Seychelles,25.282,15694.109,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,ZAF,South Africa,1470.0,69592.575,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,ZWE,Zimbabwe,273.3255,53599.11,False
+2023,importer_reported,clinker,252310,ZAF,South Africa,SWZ,Eswatini,40425.07,4331917.07,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,SWZ,Eswatini,129913.15,12327080.83,False
+2023,importer_reported,clinker,252310,ZAF,South Africa,ZMB,Zambia,1.25,235.166,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,TZA,United Rep. of Tanzania,1040.1,428575.78,False
+2023,importer_reported,grey cement,252329,ZAF,South Africa,ZMB,Zambia,284.979,152394.464,False
+2023,importer_reported,grey cement,252329,ZWE,Zimbabwe,ZMB,Zambia,30.0,621.168,False
+2023,importer_reported,grey cement,252329,SSD,South Sudan,UGA,Uganda,7.86,3930.0,False
+2023,exporter_reported,clinker,252310,SWZ,Eswatini,ZAF,South Africa,0.05,5.55,False
+2023,exporter_reported,clinker,252310,TGO,Togo,BEN,Benin,58792.1,5947559.92,False
+2023,exporter_reported,clinker,252310,TGO,Togo,GHA,Ghana,20000.0,1733543.09,False
+2023,exporter_reported,clinker,252310,TGO,Togo,BFA,Burkina Faso,630000.0,40715919.003,False
+2023,exporter_reported,clinker,252310,TUN,Tunisia,ALB,Albania,22905.0,1262745.129,False
+2023,exporter_reported,clinker,252310,TUN,Tunisia,ITA,Italy,17999.0,1431046.922,False
+2023,exporter_reported,clinker,252310,TUN,Tunisia,LBN,Lebanon,27152.0,1252418.391,False
+2023,exporter_reported,clinker,252310,TUN,Tunisia,MEX,Mexico,188735.0,10022816.041,False
+2023,exporter_reported,clinker,252310,TUN,Tunisia,ESP,Spain,0.1,539.627,False
+2023,exporter_reported,clinker,252310,TUN,Tunisia,TUR,Türkiye,0.108,35.017,False
+2023,exporter_reported,clinker,252310,TUN,Tunisia,USA,USA,42606.0,2284674.139,False
+2023,exporter_reported,clinker,252310,TUN,Tunisia,_X ,"Areas, nes",162500.0,6930851.22,False
+2023,exporter_reported,grey cement,252329,SWZ,Eswatini,CHN,China,0.013,5.25,False
+2023,exporter_reported,grey cement,252329,SWZ,Eswatini,MOZ,Mozambique,52.4,6893.15,False
+2023,exporter_reported,grey cement,252329,SWZ,Eswatini,ZAF,South Africa,118.44805000000001,66363.75,False
+2023,exporter_reported,grey cement,252329,TGO,Togo,GHA,Ghana,5000.0,370937.25,False
+2023,exporter_reported,grey cement,252329,TUN,Tunisia,ALB,Albania,31993.6,1617347.372,False
+2023,exporter_reported,grey cement,252329,TUN,Tunisia,FRA,France,2815.47,170551.005,False
+2023,exporter_reported,grey cement,252329,TUN,Tunisia,IRQ,Iraq,4.0,4052.745,False
+2023,exporter_reported,grey cement,252329,TUN,Tunisia,ITA,Italy,239394.0,13588849.841,False
+2023,exporter_reported,grey cement,252329,TUN,Tunisia,LBY,Libya,1400820.0,69800176.913,False
+2023,exporter_reported,grey cement,252329,TUN,Tunisia,MLT,Malta,215605.0,13007141.804,False
+2023,exporter_reported,grey cement,252329,TUN,Tunisia,MEX,Mexico,17.418,3279.558,False
+2023,exporter_reported,grey cement,252329,TUN,Tunisia,ESP,Spain,249390.0,15321758.684,False
+2023,exporter_reported,grey cement,252329,TUN,Tunisia,BFA,Burkina Faso,56.0,15485.952,False
+2023,exporter_reported,clinker,252310,UGA,Uganda,BDI,Burundi,0.1,24.73,False
+2023,exporter_reported,clinker,252310,UGA,Uganda,CAF,Central African Rep.,0.5,593.53,False
+2023,exporter_reported,clinker,252310,UGA,Uganda,COD,Dem. Rep. of the Congo,7.15,1957.67,False
+2023,exporter_reported,clinker,252310,UGA,Uganda,RWA,Rwanda,500.0,36598.3,False
+2023,exporter_reported,clinker,252310,UGA,Uganda,SSD,South Sudan,22.6,2893.92,False
+2023,exporter_reported,clinker,252310,EGY,Egypt,BEL,Belgium,87259.5,5235570.0,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,CMR,Cameroon,587768.3466670001,35266100.8,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,TCD,Chad,87569.629033,5254177.742,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,COG,Congo,75605.833333,4536350.0,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,BEN,Benin,197648.381667,11858902.9,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,DOM,Dominican Rep.,84995.31666699999,5099719.0,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,GNQ,Equatorial Guinea,48154.166667000005,2889250.0,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,GAB,Gabon,268476.85,16108611.0,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,GMB,Gambia,37660.583332999995,2259635.0,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,PSE,State of Palestine,8200.0,492000.0,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,GHA,Ghana,1374065.297,82443917.82,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,GRC,Greece,51225.7,3073542.0,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,GIN,Guinea,527024.183333,31621451.0,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,ITA,Italy,5903.749052,354224.943,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,CIV,Côte d'Ivoire,2180549.6675,130832980.05,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,JOR,Jordan,26356.022,1581361.32,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,KEN,Kenya,29108.333333000002,1746500.0,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,LBN,Lebanon,130616.41129999999,7836984.678,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,LBR,Liberia,379713.803833,22782828.23,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,MLI,Mali,211921.7,12715302.0,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,MRT,Mauritania,138293.0,8297580.0,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,GNB,Guinea-Bissau,16625.0,997500.0,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,SEN,Senegal,148611.16666699998,8916670.0,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,SLE,Sierra Leone,81030.0,4861800.0,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,VNM,Viet Nam,23494.5,1409670.0,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,ZAF,South Africa,29537.939167,1772276.35,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,ESP,Spain,292182.333333,17530940.0,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,SYR,Syria,6202.965,372177.9,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,TGO,Togo,412992.220333,24779533.22,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,TUR,Türkiye,24860.063,1491603.78,True
+2023,exporter_reported,clinker,252310,EGY,Egypt,BFA,Burkina Faso,417918.9475,25075136.85,True
+2023,exporter_reported,clinker,252310,TZA,United Rep. of Tanzania,BDI,Burundi,12972.5,1212385.92,False
+2023,exporter_reported,clinker,252310,TZA,United Rep. of Tanzania,COD,Dem. Rep. of the Congo,3087.2,265590.26,False
+2023,exporter_reported,clinker,252310,TZA,United Rep. of Tanzania,FRA,France,0.032,5.79,False
+2023,exporter_reported,clinker,252310,TZA,United Rep. of Tanzania,MWI,Malawi,360.0,43614.46,False
+2023,exporter_reported,clinker,252310,TZA,United Rep. of Tanzania,MOZ,Mozambique,0.02,15.08,False
+2023,exporter_reported,clinker,252310,TZA,United Rep. of Tanzania,RWA,Rwanda,15046.57,677762.63,False
+2023,exporter_reported,clinker,252310,TZA,United Rep. of Tanzania,SOM,Somalia,0.112,9.0,False
+2023,exporter_reported,clinker,252310,TZA,United Rep. of Tanzania,UGA,Uganda,0.056,20.0,False
+2023,exporter_reported,grey cement,252329,UGA,Uganda,BDI,Burundi,0.25,59.36,False
+2023,exporter_reported,grey cement,252329,UGA,Uganda,COD,Dem. Rep. of the Congo,200758.2,31988954.5,False
+2023,exporter_reported,grey cement,252329,UGA,Uganda,KEN,Kenya,0.25,37.12,False
+2023,exporter_reported,grey cement,252329,UGA,Uganda,RWA,Rwanda,82403.0,11916008.06,False
+2023,exporter_reported,grey cement,252329,UGA,Uganda,SSD,South Sudan,347373.6,44486703.23,False
+2023,exporter_reported,grey cement,252329,UGA,Uganda,SDN,Sudan,433.5,111111.01,False
+2023,exporter_reported,grey cement,252329,UGA,Uganda,TZA,United Rep. of Tanzania,13897.3,3257931.19,False
+2023,exporter_reported,grey cement,252329,EGY,Egypt,COM,Comoros,29704.125,2851596.0,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,GNQ,Equatorial Guinea,38957.875,3739956.0,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,PSE,State of Palestine,294245.860625,28247602.62,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,DEU,Germany,0.8899170000000001,85.432,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,GHA,Ghana,283738.40625,27238887.0,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,GRC,Greece,5381.25,516600.0,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,HTI,Haiti,28461.705208,2732323.7,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,ISR,Israel,32615.0,3131040.0,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,ITA,Italy,11.625,1116.0,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,LBY,Libya,886939.681458,85146209.42,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,MDG,Madagascar,6580.502082999999,631728.2,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,MLI,Mali,214.0625,20550.0,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,MAR,Morocco,9062.02875,869954.76,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,POL,Poland,520.833333,50000.0,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,SAU,Saudi Arabia,690.625,66300.0,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,SLE,Sierra Leone,460988.167708,44254864.1,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,SOM,Somalia,10270.833333,986000.0,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,ESP,Spain,2031.25,195000.0,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,SDN,Sudan,189969.877821,18237108.271,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,CHE,Switzerland,0.11471899999999999,11.013,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,TGO,Togo,29864.583333000002,2867000.0,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,GBR,United Kingdom,441.809167,42413.68,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,TZA,United Rep. of Tanzania,5223.958333,501500.0,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,USA,USA,48731.088542000005,4678184.5,True
+2023,exporter_reported,grey cement,252329,EGY,Egypt,YEM,Yemen,3587.5,344400.0,True
+2023,exporter_reported,grey cement,252329,TZA,United Rep. of Tanzania,BDI,Burundi,140456.103928,16158572.88,True
+2023,exporter_reported,grey cement,252329,TZA,United Rep. of Tanzania,CHN,China,0.0359,21.0,False
+2023,exporter_reported,grey cement,252329,TZA,United Rep. of Tanzania,COM,Comoros,19460.0,1370940.4,False
+2023,exporter_reported,grey cement,252329,TZA,United Rep. of Tanzania,COD,Dem. Rep. of the Congo,29109.311,2977793.34,False
+2023,exporter_reported,grey cement,252329,TZA,United Rep. of Tanzania,MWI,Malawi,13902.03,1567736.54,False
+2023,exporter_reported,grey cement,252329,TZA,United Rep. of Tanzania,MEX,Mexico,720.0,50400.0,False
+2023,exporter_reported,grey cement,252329,TZA,United Rep. of Tanzania,MOZ,Mozambique,3030.0,202124.32,False
+2023,exporter_reported,grey cement,252329,TZA,United Rep. of Tanzania,RWA,Rwanda,290476.2315,22242031.52,False
+2023,exporter_reported,grey cement,252329,TZA,United Rep. of Tanzania,ESP,Spain,0.023600000000000003,20.3,False
+2023,exporter_reported,grey cement,252329,TZA,United Rep. of Tanzania,UGA,Uganda,240.0,27285.93,False
+2023,exporter_reported,grey cement,252329,TZA,United Rep. of Tanzania,ZMB,Zambia,982.3,113062.36,False
+2023,importer_reported,clinker,252310,TUN,Tunisia,CMR,Cameroon,112.0,22343.554,False
+2023,importer_reported,grey cement,252329,TUN,Tunisia,ALB,Albania,28293.6,1778705.502,False
+2023,importer_reported,clinker,252310,EGY,Egypt,AUT,Austria,0.0,394.663,False
+2023,importer_reported,clinker,252310,EGY,Egypt,BEL,Belgium,140515.0,7843981.168,False
+2023,importer_reported,clinker,252310,EGY,Egypt,CMR,Cameroon,824525.0,42534526.684,False
+2023,importer_reported,clinker,252310,TZA,United Rep. of Tanzania,BDI,Burundi,12732.5,873614.18,False
+2023,importer_reported,grey cement,252329,TZA,United Rep. of Tanzania,BDI,Burundi,126382.506,11267445.135,False
+2023,importer_reported,clinker,252310,TGO,Togo,BEN,Benin,63151.0,3773098.121,False
+2023,importer_reported,grey cement,252329,TGO,Togo,BEN,Benin,2.0,204.399,False
+2023,importer_reported,grey cement,252329,TUN,Tunisia,COG,Congo,56.0,3468.554,False
+2023,importer_reported,clinker,252310,UGA,Uganda,COD,Dem. Rep. of the Congo,4.95,1149.63,False
+2023,importer_reported,grey cement,252329,UGA,Uganda,COD,Dem. Rep. of the Congo,68228.55,23843763.35,False
+2023,importer_reported,clinker,252310,EGY,Egypt,CAN,Canada,17750.0,854687.466,False
+2023,importer_reported,clinker,252310,EGY,Egypt,CYP,Cyprus,0.109,475.758,False
+2023,importer_reported,clinker,252310,EGY,Egypt,BEN,Benin,186483.0,10696070.095,False
+2023,importer_reported,clinker,252310,EGY,Egypt,DOM,Dominican Rep.,76692.5,5644883.5,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,COM,Comoros,11372.5,944388.409,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,CYP,Cyprus,0.005,44.332,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,DNK,Denmark,0.032,3.193,False
+2023,importer_reported,clinker,252310,TZA,United Rep. of Tanzania,COD,Dem. Rep. of the Congo,70.0,5294.55,False
+2023,importer_reported,grey cement,252329,TZA,United Rep. of Tanzania,COM,Comoros,12565.9,1060068.178,False
+2023,importer_reported,grey cement,252329,TZA,United Rep. of Tanzania,COD,Dem. Rep. of the Congo,5962.435,332202.19,False
+2023,importer_reported,clinker,252310,TUN,Tunisia,DJI,Djibouti,28.143,10781.332,False
+2023,importer_reported,grey cement,252329,TUN,Tunisia,FRA,France,2871.403,326298.926,False
+2023,importer_reported,grey cement,252329,TUN,Tunisia,GAB,Gabon,32.807,3810.331,False
+2023,importer_reported,clinker,252310,EGY,Egypt,FRA,France,1052.83,136247.816,False
+2023,importer_reported,clinker,252310,EGY,Egypt,DJI,Djibouti,637.33,119702.046,False
+2023,importer_reported,clinker,252310,EGY,Egypt,GAB,Gabon,277030.8,19973990.117,False
+2023,importer_reported,clinker,252310,EGY,Egypt,GMB,Gambia,66.285,649353.229,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,PSE,State of Palestine,538.398532,56708.741,True
+2023,importer_reported,clinker,252310,TZA,United Rep. of Tanzania,FRA,France,0.03,112.301,False
+2023,importer_reported,clinker,252310,TGO,Togo,GHA,Ghana,6376.0,453036.699,False
+2023,importer_reported,grey cement,252329,TGO,Togo,GHA,Ghana,1084.45,93881.796,False
+2023,importer_reported,clinker,252310,TUN,Tunisia,GRC,Greece,0.008,73.526,False
+2023,importer_reported,clinker,252310,EGY,Egypt,DEU,Germany,6.081,2158.984,False
+2023,importer_reported,clinker,252310,EGY,Egypt,GHA,Ghana,1489134.0,93527706.868,False
+2023,importer_reported,clinker,252310,EGY,Egypt,GRC,Greece,46495.603,5623614.298,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,DEU,Germany,9.643,1135.888,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,GHA,Ghana,389077.0,35507326.929,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,GRC,Greece,0.0,261.667,False
+2023,importer_reported,clinker,252310,SWZ,Eswatini,LSO,Lesotho,34.0,3500.66,False
+2023,importer_reported,clinker,252310,TUN,Tunisia,ITA,Italy,5999.0,393439.05,False
+2023,importer_reported,clinker,252310,TUN,Tunisia,LBN,Lebanon,58148.790314000005,3955000.0,True
+2023,importer_reported,grey cement,252329,TUN,Tunisia,ITA,Italy,216390.98,18069962.224,False
+2023,importer_reported,grey cement,252329,TUN,Tunisia,MLT,Malta,226476.98,17584872.683,False
+2023,importer_reported,grey cement,252329,TUN,Tunisia,MRT,Mauritania,166.2,11332.505,False
+2023,importer_reported,grey cement,252329,UGA,Uganda,KEN,Kenya,0.25,2.945,False
+2023,importer_reported,clinker,252310,EGY,Egypt,ITA,Italy,8300.0,596003.913,False
+2023,importer_reported,clinker,252310,EGY,Egypt,CIV,Côte d'Ivoire,2117319.52,125833204.74,False
+2023,importer_reported,clinker,252310,EGY,Egypt,JOR,Jordan,23488.882235,1597600.375,True
+2023,importer_reported,clinker,252310,EGY,Egypt,KEN,Kenya,49900.0,2869762.239,False
+2023,importer_reported,clinker,252310,EGY,Egypt,LBN,Lebanon,134812.42011,9169290.0,True
+2023,importer_reported,clinker,252310,EGY,Egypt,LBR,Liberia,327208.964979,24721387.09,True
+2023,importer_reported,clinker,252310,EGY,Egypt,MLI,Mali,234108.0,15613444.339,False
+2023,importer_reported,clinker,252310,EGY,Egypt,MLT,Malta,0.063,121.102,False
+2023,importer_reported,clinker,252310,EGY,Egypt,MRT,Mauritania,129540.0,7883580.604,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,ISR,Israel,189662.787192,19937000.0,True
+2023,importer_reported,grey cement,252329,EGY,Egypt,ITA,Italy,18.0,1946.284,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,CIV,Côte d'Ivoire,168.0,13379.425,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,MDG,Madagascar,7009.5,669203.766,False
+2023,importer_reported,grey cement,252329,TZA,United Rep. of Tanzania,MWI,Malawi,13472.894,1952073.29,False
+2023,importer_reported,grey cement,252329,SWZ,Eswatini,MOZ,Mozambique,60.759904999999996,8000.0,True
+2023,importer_reported,grey cement,252329,UGA,Uganda,RWA,Rwanda,75654.5,12836801.993,False
+2023,importer_reported,clinker,252310,EGY,Egypt,MOZ,Mozambique,55000.0,3281000.0,False
+2023,importer_reported,clinker,252310,EGY,Egypt,SEN,Senegal,211550.0,11889181.207,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,POL,Poland,1000.0,101946.0,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,SEN,Senegal,446.0,23711.082,False
+2023,importer_reported,clinker,252310,TZA,United Rep. of Tanzania,RWA,Rwanda,15046.82,1510425.43,False
+2023,importer_reported,grey cement,252329,TZA,United Rep. of Tanzania,MOZ,Mozambique,1200.0,81000.0,False
+2023,importer_reported,grey cement,252329,TZA,United Rep. of Tanzania,RWA,Rwanda,309592.7315,38565109.332,False
+2023,importer_reported,clinker,252310,SWZ,Eswatini,ZAF,South Africa,0.05,5.149,False
+2023,importer_reported,grey cement,252329,SWZ,Eswatini,ZAF,South Africa,0.7415,180.485,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,SRB,Serbia,0.01,55.0,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,ZAF,South Africa,0.0057599999999999995,46.558,False
+2023,importer_reported,clinker,252310,TUN,Tunisia,ESP,Spain,0.1705,843.292,False
+2023,importer_reported,grey cement,252329,TUN,Tunisia,ESP,Spain,249389.925583,22277012.839,False
+2023,importer_reported,clinker,252310,EGY,Egypt,ESP,Spain,0.0,2836256.633,False
+2023,importer_reported,grey cement,252329,TUN,Tunisia,TGO,Togo,224.0,27047.373,False
+2023,importer_reported,clinker,252310,EGY,Egypt,CHE,Switzerland,0.012,56.741,False
+2023,importer_reported,clinker,252310,EGY,Egypt,TGO,Togo,311113.6,14497044.301,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,ARE,United Arab Emirates,0.09,4.569,False
+2023,importer_reported,clinker,252310,TGO,Togo,BFA,Burkina Faso,689114.74,77819443.977,False
+2023,importer_reported,grey cement,252329,TGO,Togo,BFA,Burkina Faso,960.0,69399.455,False
+2023,importer_reported,clinker,252310,TUN,Tunisia,USA,USA,42606.0,3859483.0,False
+2023,importer_reported,clinker,252310,TUN,Tunisia,BFA,Burkina Faso,223.65,18865.044,False
+2023,importer_reported,grey cement,252329,TUN,Tunisia,TUR,Türkiye,0.118,39.0,False
+2023,importer_reported,grey cement,252329,TUN,Tunisia,USA,USA,47351.0,8057252.0,False
+2023,importer_reported,grey cement,252329,TUN,Tunisia,BFA,Burkina Faso,233.074,12245.051,False
+2023,importer_reported,grey cement,252329,UGA,Uganda,TZA,United Rep. of Tanzania,6170.0,2559928.46,False
+2023,importer_reported,clinker,252310,EGY,Egypt,TUR,Türkiye,36380.79,1820778.0,False
+2023,importer_reported,clinker,252310,EGY,Egypt,UGA,Uganda,28.0,4348.0,False
+2023,importer_reported,clinker,252310,EGY,Egypt,USA,USA,44009.0,2746160.0,False
+2023,importer_reported,clinker,252310,EGY,Egypt,BFA,Burkina Faso,1450386.3,78395597.711,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,TUR,Türkiye,0.01,22.0,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,UGA,Uganda,9.8,1729.0,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,TZA,United Rep. of Tanzania,5277.2,243696.64,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,USA,USA,124187.0,15980319.0,False
+2023,importer_reported,grey cement,252329,EGY,Egypt,YEM,Yemen,29300.0,77171.072,False
+2023,importer_reported,grey cement,252329,TZA,United Rep. of Tanzania,UGA,Uganda,240.05,27898.0,False
+2023,exporter_reported,clinker,252310,ZMB,Zambia,BDI,Burundi,15440.0,2088927.695,False
+2023,exporter_reported,clinker,252310,ZMB,Zambia,MWI,Malawi,96989.71,8756563.697,False
+2023,exporter_reported,clinker,252310,ZMB,Zambia,ZWE,Zimbabwe,275937.41,24719504.445,False
+2023,exporter_reported,grey cement,252329,BFA,Burkina Faso,GHA,Ghana,250.0,31900.604,False
+2023,exporter_reported,grey cement,252329,BFA,Burkina Faso,MLI,Mali,935904.0,105432921.558,False
+2023,exporter_reported,grey cement,252329,ZMB,Zambia,BDI,Burundi,105312.84,14237794.857,False
+2023,exporter_reported,grey cement,252329,ZMB,Zambia,COG,Congo,30.0,2929.94,False
+2023,exporter_reported,grey cement,252329,ZMB,Zambia,COD,Dem. Rep. of the Congo,462833.9,48578124.019,False
+2023,exporter_reported,grey cement,252329,ZMB,Zambia,MWI,Malawi,198418.4,19980865.019,False
+2023,exporter_reported,grey cement,252329,ZMB,Zambia,ZAF,South Africa,0.1125,6.978,False
+2023,exporter_reported,grey cement,252329,ZMB,Zambia,ZWE,Zimbabwe,239543.0,30056198.166,False
+2023,importer_reported,grey cement,252329,ZMB,Zambia,BWA,Botswana,36.0,2003.467,False
+2023,importer_reported,grey cement,252329,ZMB,Zambia,BDI,Burundi,96932.185,17560589.261,False
+2023,importer_reported,clinker,252310,ZMB,Zambia,COD,Dem. Rep. of the Congo,0.75,149.82,False
+2023,importer_reported,grey cement,252329,ZMB,Zambia,COD,Dem. Rep. of the Congo,14172.06,1616268.57,False
+2023,importer_reported,grey cement,252329,BFA,Burkina Faso,MLI,Mali,796392.0,94409762.61,False
+2023,importer_reported,clinker,252310,ZMB,Zambia,MWI,Malawi,115351.5,15242957.85,False
+2023,importer_reported,grey cement,252329,ZMB,Zambia,MWI,Malawi,193351.6,27344680.62,False
+2023,importer_reported,clinker,252310,ZMB,Zambia,ZAF,South Africa,0.004,0.054,False
+2023,importer_reported,clinker,252310,ZMB,Zambia,ZWE,Zimbabwe,271426.52,28265455.03,False
+2023,importer_reported,grey cement,252329,ZMB,Zambia,ZWE,Zimbabwe,161955.28,21018781.11,False

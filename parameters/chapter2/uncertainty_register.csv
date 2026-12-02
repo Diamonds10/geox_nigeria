@@ -1,0 +1,21 @@
+parameter,unit,low,central,high,variation_type,priority,evidence_status,source_or_basis,planned_treatment
+Plant and renewable COC,fraction,0.064,scenario-specific,0.163,categorical finance scenarios,high,published benchmark scenarios,Nature Energy 2025 S1-S4,Full S1-S4 core matrix
+PEM electrolyser CAPEX,EUR/MW,306000,382084,900000,technology scenario,high,mixed published projection and commercial range,Nature Energy supplementary Table 1; repository 2030 projection; IRENA range,Core plus partial-2030 and OAT
+PEM electrolyser efficiency,MWh H2 HHV/MWh electricity,0.65,0.74,0.78,continuous,high,literature screening range,Nature Energy central; IRENA sensitivity range,OAT after core
+Electrolyser lifetime,years,15,20,25,discrete,medium,literature screening range,Nature Energy central and IRENA uncertainty,OAT after core
+Solar PV CAPEX,EUR/MW,945152,1415544,,technology scenario,high,published/model-derived low and benchmark,Nature Energy supplementary Table 1; documented Africa 2030 ratio,Core plus partial-2030
+Onshore wind CAPEX,EUR/MW,1153432,1529568,,technology scenario,high,published/model-derived low and benchmark,Nature Energy supplementary Table 1; documented Africa 2030 ratio,Core plus partial-2030
+Specific kiln heat,GJ/t clinker,3.2,plant-specific 3.428-3.5,4.0,continuous,high,industry screening range,GCCA/IPCC-compatible NCV boundary,Demand sensitivity then OAT
+Clinker-to-cement ratio,t clinker/t cement,0.68,0.73 Dangote; 0.80 BUA,0.85,continuous by company,high,partly reported and partly assumed,Dangote 2023 group factor; BUA data gap,Demand sensitivity and targeted alternatives
+Capacity utilisation,fraction,observed company proxy,1.0 nameplate,,two-basis scenario,high,company proxy not plant-specific,Dangote/BUA reported production and capacity,Report both; do not merge
+H2 delivery pressure,bar,25,500,,categorical,high,engineering boundary sensitivity,Legacy conversion inlet and GeoX benchmark,S2 25-bar targeted rerun
+Cracker CAPEX,USD/kW H2,300,500,700,categorical coherent cases,high,literature-bound sensitivity,IRENA carrier review,Four coherent cracker cases
+Cracker heat,kWh/kg useful H2,5,8,10,categorical coherent cases,high,literature-bound sensitivity,IRENA carrier review,Four coherent cracker cases
+Recoverable H2 fraction,fraction of stoichiometric,0.85,0.90,0.98,categorical coherent cases,high,assumption bounded by process literature,Cracker scenario register,Core PURE_CENTRAL plus sensitivity
+Process water,L/kg H2,17.5,21,22.3,continuous,medium,published averages and GeoX central,IRENA and Bluerisk 2023,Quantity sensitivity
+Transport route factor,multiplier on geodesic,1.0,unresolved,1.4,continuous,high,not yet locally calibrated,GeoX geodesic baseline; road/pipeline routing data required,Do not probabilistically vary until calibrated
+Fuel price,EUR/GJ,scenario-specific,provisional,scenario-specific,continuous by fuel,high,not plant-validated,Provisional Nigeria benchmarks,Obtain procurement evidence before headline MAC
+Fuel emissions factor,tCO2/GJ NCV,IPCC default uncertainty,IPCC central,IPCC default uncertainty,continuous by fuel,medium,authoritative default not plant assay,IPCC 2006 stationary combustion,OAT or bounded calculation
+Weather year,year,selected low-resource year,2023,selected high-resource year,discrete,high,only 2023 cutout currently available,ERA5 via atlite,Select years empirically before reruns
+NH3 upstream handling loss,fraction,0,unresolved,,continuous,medium,data gap,No defensible project-specific value yet,Obtain source before inclusion
+H2 leakage,fraction,0,unresolved,,continuous lifecycle sensitivity,medium,data gap,Supply-chain specific evidence required,Exclude from combustion MAC; add lifecycle sensitivity later

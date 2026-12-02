@@ -1,0 +1,16 @@
+finance_scenario,plant_demand_basis,distance_km_geodesic,route,mode,infrastructure_class,commodity_cost_eur_per_kg,transport_and_delivery_eur_per_kg_useful_h2,cracker_cost_included,kg_nh3_per_kg_useful_h2
+S2,Obajana 30% nameplate,100,direct_h2_industrial,truck,500-bar trailer; regulated at demand centre,0.59856,0.59856,no,0
+S2,Obajana 30% nameplate,100,direct_h2_industrial,pipeline,Small Pipeline,0.178752,0.178752,no,0
+S2,Obajana 30% nameplate,100,direct_h2_500bar_sensitivity,pipeline,Small Pipeline,0.566326,0.566326,no,0
+S2,Obajana 30% nameplate,100,nh3_carrier_before_cracking,truck,30-t NH3 trailer,0.006832,0.042754,no,6.257716
+S2,Obajana 30% nameplate,100,nh3_carrier_before_cracking,pipeline,Small Pipeline,0.015028,0.094043,no,6.257716
+S2,Obajana 30% nameplate,500,direct_h2_industrial,truck,500-bar trailer; regulated at demand centre,1.360454,1.360454,no,0
+S2,Obajana 30% nameplate,500,direct_h2_industrial,pipeline,Small Pipeline,0.893758,0.893758,no,0
+S2,Obajana 30% nameplate,500,direct_h2_500bar_sensitivity,pipeline,Small Pipeline,1.281332,1.281332,no,0
+S2,Obajana 30% nameplate,500,nh3_carrier_before_cracking,truck,30-t NH3 trailer,0.031013,0.194071,no,6.257716
+S2,Obajana 30% nameplate,500,nh3_carrier_before_cracking,pipeline,Small Pipeline,0.075141,0.470214,no,6.257716
+S2,Obajana 30% nameplate,1000,direct_h2_industrial,truck,500-bar trailer; regulated at demand centre,2.312082,2.312082,no,0
+S2,Obajana 30% nameplate,1000,direct_h2_industrial,pipeline,Small Pipeline,1.787515,1.787515,no,0
+S2,Obajana 30% nameplate,1000,direct_h2_500bar_sensitivity,pipeline,Small Pipeline,2.175089,2.175089,no,0
+S2,Obajana 30% nameplate,1000,nh3_carrier_before_cracking,truck,30-t NH3 trailer,0.061268,0.383398,no,6.257716
+S2,Obajana 30% nameplate,1000,nh3_carrier_before_cracking,pipeline,Small Pipeline,0.150283,0.940427,no,6.257716

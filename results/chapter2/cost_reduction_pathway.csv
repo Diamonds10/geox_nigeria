@@ -1,0 +1,10 @@
+route,step_order,step,delivered_eur_per_kg_useful_h2
+"Direct H2, Kalambaina",0,"S2 finance (9.4%), central case",7.4658
+"Direct H2, Kalambaina",1,S4 finance (6.4%),5.9707
+"Direct H2, Kalambaina",2,+ 2030 Africa solar and wind CAPEX,4.4226
+"Direct H2, Kalambaina",3,+ global 2023 solar CAPEX (IRENA),4.0199
+"NH3 carrier, Obajana",0,"S2 finance (9.4%), central case",7.5664
+"NH3 carrier, Obajana",1,S4 finance (6.4%),6.2068
+"NH3 carrier, Obajana",2,+ 2030 Africa solar and wind CAPEX,4.9991
+"NH3 carrier, Obajana",3,+ global 2023 solar CAPEX (IRENA),4.8462
+"NH3 carrier, Obajana",4,+ optimistic cracker (NH3 only),4.0541

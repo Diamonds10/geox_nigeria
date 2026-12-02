@@ -1,0 +1,12 @@
+factor,low_input,high_input,delivery_case,central,low,high
+Ammonia cracker technology,best case,conservative,nh3_carrier,7.6469,6.5979,9.3862
+Cost of capital,6.4%,16.3%,h2_25bar,8.3729,6.7863,12.1437
+Cost of capital,6.4%,16.3%,nh3_carrier,7.6469,6.2774,11.1928
+Longer real routes,straight,x1.4,h2_25bar,8.3729,8.3729,8.6307
+Longer real routes,straight,x1.4,nh3_carrier,7.6469,7.6469,7.8057
+Pipeline building cost,low,high,h2_25bar,8.3729,8.1709,8.3729
+Receiving terminal cost,low,high,nh3_carrier,7.6469,7.6149,7.7527
+Solar and wind prices,2030,today,h2_25bar,8.3729,6.3008,8.3729
+Solar and wind prices,2030,today,nh3_carrier,7.6469,6.1353,7.6469
+Where hydrogen is produced,best zone,worst zone,h2_25bar,8.3729,8.3729,11.1238
+Where hydrogen is produced,best zone,worst zone,nh3_carrier,7.6469,7.6469,11.5381

@@ -1,0 +1,30 @@
+name: geox
+channels:
+  - conda-forge
+  - nodefaults
+  - bioconda
+
+# Versions used for the published results are pinned where they affect the
+# optimisation or its outputs (see "Software" in the paper's Experimental
+# Procedures).
+dependencies:
+  - python=3.10
+  - snakemake=7.32.4
+  - pypsa=0.26.0
+  - atlite=0.3.0
+  - pandas=2.1.4
+  - shapely=1.8.4
+  - geopandas
+  - geopy
+  - cartopy
+  - gdal
+  - rasterio
+  - numpy
+  - scipy
+  - xarray
+  - matplotlib
+  - openpyxl
+  - pytest
+  - pip
+  - pip:
+      - gurobipy==12.0.3

@@ -1,0 +1,7 @@
+production_basis,substitution_pct,h2_kt_per_year,co2_avoided_vs_coal_mt_per_year,hypothetical_carbon_value_at_eur50_meur_per_year,subsidy_expenditure_eu_pilot_upper_bid_meur_per_year,subsidy_expenditure_us_45v_2026_max_meur_per_year
+nameplate,30,256.61,2.91,145.65,123.17,782.77
+nameplate,60,513.22,5.83,291.31,246.35,1565.54
+nameplate,100,855.37,9.71,485.51,410.58,2609.23
+observed_output_proxy,30,131.07,1.49,74.40,62.91,399.82
+observed_output_proxy,60,262.14,2.98,148.79,125.83,799.63
+observed_output_proxy,100,436.90,4.96,247.98,209.71,1332.72

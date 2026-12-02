@@ -1,0 +1,25 @@
+plant,company,model_year,production_basis,substitution_pct,cement_output_t_per_year,clinker_output_t_per_year,kiln_heat_gj_per_year,substituted_heat_gj_per_year,h2_demand_kg_per_year,stoichiometric_nh3_equivalent_kg_per_year,recovery_adjusted_nh3_feed_kg_per_year,nh3_to_h2_recovery,clinker_to_cement_ratio,specific_kiln_heat_gj_per_t_clinker,h2_lhv_gj_per_kg,h2_hhv_gj_per_kg,thermal_accounting_basis,capacity_utilisation_proxy,basis_status
+Obajana Cement,Dangote Cement,2023,nameplate,30,16250000,11862500,40664650,12199395,101661625,572552624,636169582,0.9,0.73,3.428,0.12,0.142,LHV_NCV,0.46502,central_company_proxy
+Obajana Cement,Dangote Cement,2023,nameplate,60,16250000,11862500,40664650,24398790,203323250,1145105248,1272339165,0.9,0.73,3.428,0.12,0.142,LHV_NCV,0.46502,central_company_proxy
+Obajana Cement,Dangote Cement,2023,nameplate,100,16250000,11862500,40664650,40664650,338872083,1908508747,2120565275,0.9,0.73,3.428,0.12,0.142,LHV_NCV,0.46502,central_company_proxy
+Obajana Cement,Dangote Cement,2023,observed_output_proxy,30,7556575,5516300,18909876,5672963,47274689,266248421,295831579,0.9,0.73,3.428,0.12,0.142,LHV_NCV,0.46502,central_company_proxy
+Obajana Cement,Dangote Cement,2023,observed_output_proxy,60,7556575,5516300,18909876,11345925,94549378,532496843,591663158,0.9,0.73,3.428,0.12,0.142,LHV_NCV,0.46502,central_company_proxy
+Obajana Cement,Dangote Cement,2023,observed_output_proxy,100,7556575,5516300,18909876,18909876,157582296,887494738,986105264,0.9,0.73,3.428,0.12,0.142,LHV_NCV,0.46502,central_company_proxy
+Ibese Cement,Dangote Cement,2023,nameplate,30,12000000,8760000,30029280,9008784,75073200,422808092,469786769,0.9,0.73,3.428,0.12,0.142,LHV_NCV,0.46502,central_company_proxy
+Ibese Cement,Dangote Cement,2023,nameplate,60,12000000,8760000,30029280,18017568,150146400,845616183,939573537,0.9,0.73,3.428,0.12,0.142,LHV_NCV,0.46502,central_company_proxy
+Ibese Cement,Dangote Cement,2023,nameplate,100,12000000,8760000,30029280,30029280,250244000,1409360306,1565955895,0.9,0.73,3.428,0.12,0.142,LHV_NCV,0.46502,central_company_proxy
+Ibese Cement,Dangote Cement,2023,observed_output_proxy,30,5580240,4073575,13964216,4189265,34910539,196614219,218460243,0.9,0.73,3.428,0.12,0.142,LHV_NCV,0.46502,central_company_proxy
+Ibese Cement,Dangote Cement,2023,observed_output_proxy,60,5580240,4073575,13964216,8378529,69821079,393228438,436920486,0.9,0.73,3.428,0.12,0.142,LHV_NCV,0.46502,central_company_proxy
+Ibese Cement,Dangote Cement,2023,observed_output_proxy,100,5580240,4073575,13964216,13964216,116368465,655380729,728200810,0.9,0.73,3.428,0.12,0.142,LHV_NCV,0.46502,central_company_proxy
+Obu Cement,BUA Cement,2023,nameplate,30,6000000,5436000,17427816,5228345,43569540,245381229,272645810,0.9,0.906,3.206,0.12,0.142,LHV_NCV,0.612,bua_2023_company_reported
+Obu Cement,BUA Cement,2023,nameplate,60,6000000,5436000,17427816,10456690,87139080,490762457,545291619,0.9,0.906,3.206,0.12,0.142,LHV_NCV,0.612,bua_2023_company_reported
+Obu Cement,BUA Cement,2023,nameplate,100,6000000,5436000,17427816,17427816,145231800,817937429,908819366,0.9,0.906,3.206,0.12,0.142,LHV_NCV,0.612,bua_2023_company_reported
+Obu Cement,BUA Cement,2023,observed_output_proxy,30,3672000,3326832,10665823,3199747,26664558,150173312,166859236,0.9,0.906,3.206,0.12,0.142,LHV_NCV,0.612,bua_2023_company_reported
+Obu Cement,BUA Cement,2023,observed_output_proxy,60,3672000,3326832,10665823,6399494,53329117,300346624,333718471,0.9,0.906,3.206,0.12,0.142,LHV_NCV,0.612,bua_2023_company_reported
+Obu Cement,BUA Cement,2023,observed_output_proxy,100,3672000,3326832,10665823,10665823,88881862,500577707,556197452,0.9,0.906,3.206,0.12,0.142,LHV_NCV,0.612,bua_2023_company_reported
+Kalambaina Cement,BUA Cement,2023,nameplate,30,5000000,4530000,14523180,4356954,36307950,204484357,227204841,0.9,0.906,3.206,0.12,0.142,LHV_NCV,0.612,bua_2023_company_reported
+Kalambaina Cement,BUA Cement,2023,nameplate,60,5000000,4530000,14523180,8713908,72615900,408968715,454409683,0.9,0.906,3.206,0.12,0.142,LHV_NCV,0.612,bua_2023_company_reported
+Kalambaina Cement,BUA Cement,2023,nameplate,100,5000000,4530000,14523180,14523180,121026500,681614524,757349471,0.9,0.906,3.206,0.12,0.142,LHV_NCV,0.612,bua_2023_company_reported
+Kalambaina Cement,BUA Cement,2023,observed_output_proxy,30,3060000,2772360,8888186,2666456,22220465,125144427,139049363,0.9,0.906,3.206,0.12,0.142,LHV_NCV,0.612,bua_2023_company_reported
+Kalambaina Cement,BUA Cement,2023,observed_output_proxy,60,3060000,2772360,8888186,5332912,44440931,250288853,278098726,0.9,0.906,3.206,0.12,0.142,LHV_NCV,0.612,bua_2023_company_reported
+Kalambaina Cement,BUA Cement,2023,observed_output_proxy,100,3060000,2772360,8888186,8888186,74068218,417148089,463497877,0.9,0.906,3.206,0.12,0.142,LHV_NCV,0.612,bua_2023_company_reported

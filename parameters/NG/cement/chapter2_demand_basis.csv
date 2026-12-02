@@ -1,0 +1,5 @@
+plant,company,state,latitude,longitude,model_year,cement_capacity_t_per_year,future_capacity_t_per_year,capacity_utilisation_proxy,clinker_to_cement_ratio,clinker_ratio_low,clinker_ratio_high,specific_kiln_heat_gj_per_t_clinker,specific_kiln_heat_low,specific_kiln_heat_high,h2_lhv_gj_per_kg,h2_hhv_gj_per_kg,thermal_accounting_basis,basis_status
+Obajana Cement,Dangote Cement,Kogi,7.915,6.409,2023,16250000,16250000,0.46502,0.73,0.70,0.80,3.428,3.20,3.80,0.120,0.142,LHV_NCV,central_company_proxy
+Ibese Cement,Dangote Cement,Ogun,6.935,3.022,2023,12000000,12000000,0.46502,0.73,0.70,0.80,3.428,3.20,3.80,0.120,0.142,LHV_NCV,central_company_proxy
+Obu Cement,BUA Cement,Edo,7.273,6.072,2023,6000000,9000000,0.612,0.906,0.80,0.94,3.206,3.10,3.50,0.120,0.142,LHV_NCV,bua_2023_company_reported
+Kalambaina Cement,BUA Cement,Sokoto,13.040,5.223,2023,5000000,8000000,0.612,0.906,0.80,0.94,3.206,3.10,3.50,0.120,0.142,LHV_NCV,bua_2023_company_reported

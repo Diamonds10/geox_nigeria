@@ -1,0 +1,198 @@
+configfile: 'config.yaml'
+
+PLANT_BATCH_COUNT = int(
+    config.get('plant_optimization', {}).get('batch_count', 1)
+)
+
+
+def chapter2_conversion_parameters(wildcards):
+    if wildcards.plant_type == 'hydrogen':
+        return f'parameters/{wildcards.country}/hydrogen/conversion_parameters_chapter2.xlsx'
+    return []
+
+
+def chapter2_plant_parameter_dir(wildcards):
+    return f'parameters/chapter2/{wildcards.technology_case}/{wildcards.plant_type}'
+
+
+def chapter2_plant_parameter_files(wildcards):
+    directory = chapter2_plant_parameter_dir(wildcards)
+    files = ['buses.csv', 'generators.csv', 'links.csv', 'stores.csv']
+    if wildcards.plant_type == 'hydrogen':
+        files.append('storage_units.csv')
+    return [f'{directory}/{filename}' for filename in files]
+
+
+def chapter2_transport_parameters(wildcards):
+    return (
+        'parameters/chapter2/transport_harmonised/'
+        f'{wildcards.plant_type}_transport_parameters.xlsx'
+    )
+
+
+def chapter2_plant_batch_files(wildcards):
+    return [
+        'resources/chapter2/'
+        f'{wildcards.technology_case}/{wildcards.finance_scenario}/'
+        f'{wildcards.substitution}/'
+        f'batches_{PLANT_BATCH_COUNT}/batch_{batch}/'
+        f'hex_lc_{wildcards.country}_{wildcards.weather_year}_'
+        f'{wildcards.plant_type}.geojson'
+        for batch in range(PLANT_BATCH_COUNT)
+    ]
+
+
+def chapter2_pipeline_parameters(wildcards):
+    # The inherited GeoX hydrogen workbook priced a new small pipeline at its
+    # compressor CAPEX; hydrogen therefore uses a corrected workbook.
+    if wildcards.plant_type == 'hydrogen':
+        # Core case: Nigeria-specific pipeline CAPEX derived from the AKK and
+        # OB3 gas trunklines (see Supplementary Table S6). Output
+        # paths do not encode the pipeline case, so EHB 2021 low/central/high
+        # are post-processed as sensitivities
+        # (analysis/build_chapter2_pipeline_bounds.py).
+        return (
+            'parameters/chapter2/pipeline_corrected/'
+            'hydrogen_pipeline_parameters_nigeria_2023.xlsx'
+        )
+    return f'parameters/{wildcards.country}/{wildcards.plant_type}/pipeline_parameters.xlsx'
+
+
+def chapter2_demand_parameters(wildcards):
+    base = f'parameters/{wildcards.country}/{wildcards.plant_type}'
+    if wildcards.delivery_case == 'h2_25bar':
+        return f'{base}/demand_parameters_{wildcards.substitution}_25bar.xlsx'
+    return f'{base}/demand_parameters_{wildcards.substitution}.xlsx'
+
+wildcard_constraints:
+    # ISO alpha-2 country code
+    country = r'[A-Z]{2}',
+    # ERA5 weather year (1940-2023)
+    weather_year = r'(19[4-9]\d|20[0-1]\d|202[0-3])',
+    finance_scenario = 'S[1-4]',
+    substitution = '(30|60|100)pct',
+    technology_case = '(nature_2023_eur|projected_2030_partial)',
+    delivery_case = '(h2_500bar|h2_25bar|nh3_carrier)',
+    batch = '\\d+',
+
+# Bulk run rule to run all countries and years listed in config file
+rule optimise_all:
+   input:
+        expand('results/chapter2/{technology_case}/{delivery_case}/{finance_scenario}/{substitution}/hex_cost_components_{country}_{weather_year}_{plant_type}_{technology_case}_{delivery_case}_{finance_scenario}_R0_{substitution}.geojson',
+        **config['scenario']
+        ),
+
+# Bulk run rule to map all countries and years listed in config file
+rule map_all:
+   input:
+       expand('plots/chapter2/{technology_case}/{delivery_case}/{finance_scenario}/{substitution}/{country}_{weather_year}_{plant_type}',
+        **config['scenario']
+        ),
+
+# Clearer rule to run weather
+rule run_weather:
+    input:
+        expand('cutouts/{country}_{weather_year}.nc',
+        **config['scenario']
+        ),
+
+
+rule get_weather_data:
+    input:
+        hexagons = 'data/{country}/hex_final_{country}.geojson'
+    output:
+        'cutouts/{country}_{weather_year}.nc',
+    script:
+        'src/prep/get_weather_data.py'
+
+rule prepare_chapter2_renewable_profiles:
+    input:
+        cutout = 'cutouts/{country}_{weather_year}.nc',
+        hexagons = 'data/{country}/hex_final_{country}.geojson'
+    output:
+        'resources/chapter2/profiles/{country}_{weather_year}.nc'
+    script:
+        'analysis/prepare_chapter2_renewable_profiles.py'
+
+rule optimize_transport:
+    input:
+        hexagons = 'data/{country}/hex_final_{country}.geojson',
+        technology_parameters = 'parameters/{country}/{plant_type}/technology_parameters.xlsx',
+        demand_parameters = chapter2_demand_parameters,
+        country_parameters = 'parameters/{country}/{plant_type}/country_parameters_{finance_scenario}.xlsx',
+        transport_parameters = chapter2_transport_parameters,
+        pipeline_parameters = chapter2_pipeline_parameters,
+        conversion_parameters = chapter2_conversion_parameters
+    output:
+        'resources/chapter2/{technology_case}/{delivery_case}/{finance_scenario}/{substitution}/hex_transport_{country}_{plant_type}.geojson'
+    script:
+        'src/main/transport_optimization.py'
+
+rule calculate_water_costs:
+    input:
+        technology_parameters = 'parameters/{country}/{plant_type}/technology_parameters.xlsx',
+        country_parameters = 'parameters/{country}/{plant_type}/country_parameters_{finance_scenario}.xlsx',
+        hexagons = 'data/{country}/hex_final_{country}.geojson'
+    output:
+        'resources/chapter2/{technology_case}/{finance_scenario}/hex_water_{country}_{plant_type}.geojson'
+    script:
+        'src/main/water_cost.py'
+
+rule optimize_plant_batch:
+    input:
+        transport_parameters = chapter2_transport_parameters,
+        country_parameters = 'parameters/{country}/{plant_type}/country_parameters_{finance_scenario}.xlsx',
+        demand_parameters = 'parameters/{country}/{plant_type}/demand_parameters_{substitution}.xlsx',
+        hexagons = 'resources/chapter2/{technology_case}/{finance_scenario}/hex_water_{country}_{plant_type}.geojson',
+        renewable_profiles = 'resources/chapter2/profiles/{country}_{weather_year}.nc',
+        plant_parameters = chapter2_plant_parameter_files
+    output:
+        'resources/chapter2/{technology_case}/{finance_scenario}/{substitution}/batches_' + str(PLANT_BATCH_COUNT) + '/batch_{batch}/hex_lc_{country}_{weather_year}_{plant_type}.geojson'
+    params:
+        plant_parameter_dir = chapter2_plant_parameter_dir,
+        batch_index = lambda wildcards: int(wildcards.batch),
+        batch_count = PLANT_BATCH_COUNT
+    script:
+        'src/main/plant_optimization.py'
+
+rule optimize_plant:
+    input:
+        hexagons = 'resources/chapter2/{technology_case}/{finance_scenario}/hex_water_{country}_{plant_type}.geojson',
+        batches = chapter2_plant_batch_files
+    output:
+        'resources/chapter2/{technology_case}/{finance_scenario}/{substitution}/hex_lc_{country}_{weather_year}_{plant_type}.geojson'
+    script:
+        'analysis/merge_chapter2_plant_batches.py'
+
+rule calculate_total_costs:
+    input:
+        plant_hexagons = 'resources/chapter2/{technology_case}/{finance_scenario}/{substitution}/hex_lc_{country}_{weather_year}_{plant_type}.geojson',
+        transport_hexagons = 'resources/chapter2/{technology_case}/{delivery_case}/{finance_scenario}/{substitution}/hex_transport_{country}_{plant_type}.geojson',
+        demand_parameters = chapter2_demand_parameters
+    output:
+        'results/chapter2/{technology_case}/{delivery_case}/{finance_scenario}/{substitution}/hex_total_cost_{country}_{weather_year}_{plant_type}_{technology_case}_{delivery_case}_{finance_scenario}_R0_{substitution}.geojson'
+    script:
+        'src/main/total_costs.py'
+
+rule calculate_cost_components:
+    input:
+        hexagons = 'results/chapter2/{technology_case}/{delivery_case}/{finance_scenario}/{substitution}/hex_total_cost_{country}_{weather_year}_{plant_type}_{technology_case}_{delivery_case}_{finance_scenario}_R0_{substitution}.geojson',
+        demand_parameters = chapter2_demand_parameters,
+        country_parameters = 'parameters/{country}/{plant_type}/country_parameters_{finance_scenario}.xlsx',
+        plant_parameters = chapter2_plant_parameter_files
+    output:
+        'results/chapter2/{technology_case}/{delivery_case}/{finance_scenario}/{substitution}/hex_cost_components_{country}_{weather_year}_{plant_type}_{technology_case}_{delivery_case}_{finance_scenario}_R0_{substitution}.geojson',
+        'results/chapter2/{technology_case}/{delivery_case}/{finance_scenario}/{substitution}/hex_cost_components_{country}_{weather_year}_{plant_type}_{technology_case}_{delivery_case}_{finance_scenario}_R0_{substitution}.csv'
+    params:
+        plant_parameter_dir = chapter2_plant_parameter_dir
+    script:
+        'src/main/costs_by_component.py'
+
+rule calculate_map_costs:
+    input:
+        hexagons = 'results/chapter2/{technology_case}/{delivery_case}/{finance_scenario}/{substitution}/hex_cost_components_{country}_{weather_year}_{plant_type}_{technology_case}_{delivery_case}_{finance_scenario}_R0_{substitution}.geojson',
+        demand_parameters = chapter2_demand_parameters
+    output:
+        directory('plots/chapter2/{technology_case}/{delivery_case}/{finance_scenario}/{substitution}/{country}_{weather_year}_{plant_type}')
+    script:
+        'src/main/map_costs.py'

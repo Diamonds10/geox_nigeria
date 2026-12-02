@@ -1,0 +1,13 @@
+example,counterfactual,h2_price_eur_per_kg,h2_mass_kg,displaced_heat_gj_lhv,combustion_co2_avoided_t,h2_cost_eur,displaced_fuel_cost_eur,incremental_cost_eur,mac_eur_per_tco2,remaining_calcination_tco2
+10_kg_H2,petcoke_benchmark,4.0,10.0,1.2,0.117,40.0,4.68,35.32,301.88,not_applicable
+10_kg_H2,petcoke_benchmark,6.0,10.0,1.2,0.117,60.0,4.68,55.32,472.821,not_applicable
+10_kg_H2,petcoke_benchmark,8.0,10.0,1.2,0.117,80.0,4.68,75.32,643.761,not_applicable
+10_kg_H2,dangote_2023_proxy,4.0,10.0,1.2,0.085106,40.0,4.880506,35.119494,412.654,not_applicable
+10_kg_H2,dangote_2023_proxy,6.0,10.0,1.2,0.085106,60.0,4.880506,55.119494,647.654,not_applicable
+10_kg_H2,dangote_2023_proxy,8.0,10.0,1.2,0.085106,80.0,4.880506,75.119494,882.654,not_applicable
+1_t_clinker_30pct,petcoke_benchmark,4.0,8.57,1.0284,0.100269,34.28,4.01076,30.26924,301.88,0.52
+1_t_clinker_30pct,petcoke_benchmark,6.0,8.57,1.0284,0.100269,51.42,4.01076,47.40924,472.821,0.52
+1_t_clinker_30pct,petcoke_benchmark,8.0,8.57,1.0284,0.100269,68.56,4.01076,64.54924,643.761,0.52
+1_t_clinker_30pct,dangote_2023_proxy,4.0,8.57,1.0284,0.072936,34.28,4.182593,30.097407,412.654,0.52
+1_t_clinker_30pct,dangote_2023_proxy,6.0,8.57,1.0284,0.072936,51.42,4.182593,47.237407,647.654,0.52
+1_t_clinker_30pct,dangote_2023_proxy,8.0,8.57,1.0284,0.072936,68.56,4.182593,64.377407,882.654,0.52

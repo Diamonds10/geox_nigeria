@@ -1,0 +1,5 @@
+plant,best_h3_index,production_eur_per_kg_h2,water_eur_per_kg_h2,delivered_eur_per_kg_h2,distance_km,selected_transport_mode,pipeline_size_if_pipeline,maximum_component_residual_eur_per_kg,simulated_hexagons,analytically_scaled_hexagons,infeasible_hexagons
+Obajana Cement,8458093ffffffff,5.366933,0.027342,6.185196,749.635,pipeline,Small Pipeline,9e-10,491,0,61
+Ibese Cement,8458159ffffffff,5.598244,0.027342,6.681747,754.14,pipeline,Small Pipeline,7e-10,472,69,11
+Obu Cement,8458ab7ffffffff,6.802187,0.027576,7.109607,118.808,pipeline,Small Pipeline,3e-10,237,313,2
+Kalambaina Cement,8458159ffffffff,5.598244,0.027342,5.845613,78.286,pipeline,Small Pipeline,4e-10,15,537,0

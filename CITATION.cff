@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below and the Geo-X model."
+title: "Green hydrogen for Nigerian cement kilns: code and data"
+authors:
+- family-names: "Inuwa"
+  given-names: "Haruna"
+- family-names: "Leonard"
+  given-names: "Alycia"
+- family-names: "Hirmer"
+  given-names: "Stephanie"
+url: "https://github.com/Diamonds10/geox_nigeria"
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+  - family-names: "Inuwa"
+    given-names: "Haruna"
+  - family-names: "Leonard"
+    given-names: "Alycia"
+  - family-names: "Hirmer"
+    given-names: "Stephanie"
+  title: "Delivering green hydrogen to Africa's heavy industry: a spatial supply-chain analysis of four Nigerian cement plants"
+  journal: "Joule"
+  status: submitted
+references:
+- type: article
+  authors:
+  - family-names: "Halloran"
+    given-names: "Claire"
+  - family-names: "Leonard"
+    given-names: "Alycia"
+  - family-names: "Salmon"
+    given-names: "Nicholas"
+  - family-names: "Müller"
+    given-names: "Leander"
+  - family-names: "Hirmer"
+    given-names: "Stephanie"
+  title: "GeoH2 model: Geospatial cost optimization of green hydrogen production including storage and transportation"
+  journal: "MethodsX"
+  volume: 12
+  start: 102660
+  year: 2024
+  doi: 10.1016/j.mex.2024.102660

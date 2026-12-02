@@ -1,0 +1,64 @@
+path,size_bytes,modified_utc,sha256,note
+Snakefile_chapter2,9156,2026-12-02T13:37:33+00:00,d1204245fe273f7d571b298db45c18153ac72a948a9d7d7f37c174bff2b841b8,current input
+config_NG_top4_hydrogen.yaml,1221,2026-10-12T12:49:25+00:00,3ff7692cce752777ca2821325de0364d0fc84ed79a9f91c1e289a666684ab7d5,current input
+config_NG_top4_ammonia.yaml,1223,2026-10-12T12:49:21+00:00,6ac637288edc1ca6f75d3e991b55b8628497f45bbec3ebf7ae0a63e75d47a954,current input
+config_NG_top4_hydrogen_25bar.yaml,896,2026-09-24T18:43:36+00:00,6b7c71f41995b6e83d834d8cc7e6d7f5e3dad5e35f5687c59f208145aa4352d4,current input
+environment.yaml,276,2025-12-03T14:36:16+00:00,f960c9e24d48880dc124918fbfd6b9d979da696ef712bd30b1afdca9b348a2b9,current input
+parameters/chapter2/technology_parameter_register.csv,5685,2026-11-11T21:22:50+00:00,db0d22e3a63a4735de19f1ecb36a995f5d9fe183ae5ee51353eb47c16c46269b,current input
+parameters/chapter2/nature_2023_eur/ammonia/buses.csv,211,2026-09-24T12:06:44+00:00,7a069fd5a74ff8701f3e3b7f0b01cf4892a8ea1a63ee4e2c60dea0aa7437f316,current input
+parameters/chapter2/nature_2023_eur/ammonia/generators.csv,275,2026-09-24T12:06:44+00:00,a75c74387723dc99825c35ed88bee20f3c26598077885c281d4e47a5bdf90fc3,current input
+parameters/chapter2/nature_2023_eur/ammonia/links.csv,751,2026-09-24T12:06:44+00:00,454a674453d1ae1dcd218b6b609c6770b293821c915603d4f858ea8678f1aaa5,current input
+parameters/chapter2/nature_2023_eur/ammonia/stores.csv,343,2026-09-24T12:06:44+00:00,d485aac26a0ce414139a4a7362061209dcc2833858f2348cacc770e09aca01f9,current input
+parameters/chapter2/nature_2023_eur/hydrogen/buses.csv,97,2026-09-24T12:06:44+00:00,bb896eb5513e096be8e9fcf1f6dfea053a5ec3e7302424cff9d4d0e3dab17ea0,current input
+parameters/chapter2/nature_2023_eur/hydrogen/generators.csv,214,2026-09-24T12:06:44+00:00,614c745d5d9ab45e5027cf44d7ef2d5bee8546419cdf075fa269c2ad8cb40373,current input
+parameters/chapter2/nature_2023_eur/hydrogen/links.csv,362,2026-09-24T12:06:44+00:00,fe6610acf4173a55024ef3376ef8ea6b668bf10c8fa72c0a50e951d617c49b3e,current input
+parameters/chapter2/nature_2023_eur/hydrogen/storage_units.csv,90,2026-09-24T12:06:44+00:00,422cb7f14fc9e5e7815b99c4d97a6a7a5ad8b073d99db9ec5b1c15c627f712f1,current input
+parameters/chapter2/nature_2023_eur/hydrogen/stores.csv,153,2026-09-24T12:06:44+00:00,132c05e3c206a40bb39f41345b8e35a3da73ac1ac1da102e7228f8ebc987228d,current input
+parameters/chapter2/projected_2030_partial/ammonia/buses.csv,211,2026-09-24T12:06:44+00:00,7a069fd5a74ff8701f3e3b7f0b01cf4892a8ea1a63ee4e2c60dea0aa7437f316,current input
+parameters/chapter2/projected_2030_partial/ammonia/generators.csv,274,2026-09-24T12:06:44+00:00,659b4e5fb718168f0f255ad3067256f4e15f6b0d382a22d52e8bad25ff988eaa,current input
+parameters/chapter2/projected_2030_partial/ammonia/links.csv,751,2026-09-24T12:06:44+00:00,6f0a714d739d76ef85e3a9f6980a86f452c75053d456f65c5054b52541094c0e,current input
+parameters/chapter2/projected_2030_partial/ammonia/stores.csv,343,2026-09-24T12:06:44+00:00,d485aac26a0ce414139a4a7362061209dcc2833858f2348cacc770e09aca01f9,current input
+parameters/chapter2/projected_2030_partial/hydrogen/buses.csv,97,2026-09-24T12:06:44+00:00,bb896eb5513e096be8e9fcf1f6dfea053a5ec3e7302424cff9d4d0e3dab17ea0,current input
+parameters/chapter2/projected_2030_partial/hydrogen/generators.csv,213,2026-09-24T12:06:44+00:00,70c7c099ce743e3c27629e5034ca97d530a24e25beebe87bf4a40a7c91f76bc3,current input
+parameters/chapter2/projected_2030_partial/hydrogen/links.csv,362,2026-09-24T12:06:44+00:00,a31e9c0c76dfd7518c8de23d42403398925fbbc47223910da0285706bb033e32,current input
+parameters/chapter2/projected_2030_partial/hydrogen/storage_units.csv,90,2026-09-24T12:06:44+00:00,422cb7f14fc9e5e7815b99c4d97a6a7a5ad8b073d99db9ec5b1c15c627f712f1,current input
+parameters/chapter2/projected_2030_partial/hydrogen/stores.csv,153,2026-09-24T12:06:44+00:00,132c05e3c206a40bb39f41345b8e35a3da73ac1ac1da102e7228f8ebc987228d,current input
+parameters/chapter2/africa_context/Plant-level data - Global Cement and Concrete Tracker - July 2026 - Standard Copy V1.xlsx,1445945,2026-11-03T12:57:27+00:00,3fc861ebd0be8f6e980b5bff6c05f28472f7b82f9f31f78d7fb98127938a33fb,current input
+parameters/chapter2/pipeline_corrected/hydrogen_pipeline_parameters_ehb2021_central.xlsx,7177,2026-10-08T13:46:43+00:00,85a89607b18d9a943377d59f6044eaebfa0018eb89ad560fce1ed0b44ee7c212,sensitivity input only: EHB 2021 pipeline bounds; not used by core runs
+parameters/chapter2/pipeline_corrected/hydrogen_pipeline_parameters_ehb2021_high.xlsx,7178,2026-10-08T13:46:46+00:00,3d3c1852a928528f6f42f6bcc85f565afec7ca4efa4d6b6f8373ff1d380464a5,sensitivity input only: EHB 2021 pipeline bounds; not used by core runs
+parameters/chapter2/pipeline_corrected/hydrogen_pipeline_parameters_ehb2021_low.xlsx,7176,2026-10-08T13:46:40+00:00,6e3e96212ce25d8315055fdc98d9eabbe0f46fe37837660461bee5c75319d0da,sensitivity input only: EHB 2021 pipeline bounds; not used by core runs
+parameters/chapter2/pipeline_corrected/hydrogen_pipeline_parameters_nigeria_2023.xlsx,7190,2026-10-08T13:46:47+00:00,f8be13a1b1b0aa2b2198537f36f8544c002723f81a0a82c3bbdc26a61286f34e,core input: direct-H2 pipeline CAPEX (Nigeria AKK/OB3 proxy) used by the 12 direct-H2 core runs
+parameters/chapter2/transport_harmonised/ammonia_transport_parameters.xlsx,5520,2026-09-24T18:22:36+00:00,2eb8c97461cd3a87333069442abae1270739b39f6e5a29044159b52ca5622a25,current input
+parameters/chapter2/transport_harmonised/hydrogen_transport_parameters.xlsx,12496,2025-10-28T13:25:52+00:00,d89bc011633f991a93ceed5f2afa505ec815733459038b2860b136f6d32dbd17,current input
+parameters/NG/hydrogen/country_parameters_S1.xlsx,5474,2026-07-08T15:36:22+00:00,bd239a4b6f7fb67e6dc7162b6204da2dc6da95fa27df9c15761ffb8d2d08928f,current input
+parameters/NG/hydrogen/country_parameters_S2.xlsx,5475,2026-07-08T15:36:22+00:00,96ae71c85f589b09d4a5c82cf58fa762ce5a46764b771d321772e26b402eb7ac,current input
+parameters/NG/hydrogen/country_parameters_S3.xlsx,5474,2026-07-08T15:36:22+00:00,eeb5230e36357f81867ddf26937ef1f0c456af947fb69626582593092971139a,current input
+parameters/NG/hydrogen/country_parameters_S4.xlsx,5477,2026-07-08T15:36:22+00:00,86055f30c4e048e08470a13feb4167c3dda1fc33c36fefe934e8f103330f2fac,current input
+parameters/NG/hydrogen/demand_parameters_100pct.xlsx,5566,2026-10-08T14:16:17+00:00,90cf46c187dda907ec1b59e83cecb2c05fec14e64be89edc4cf6f093bcee573d,current input
+parameters/NG/hydrogen/demand_parameters_30pct.xlsx,5562,2026-10-08T14:16:13+00:00,1e5206285683a952edb57567d8892f03b26c7f056ea079c1a0001fbac50df514,current input
+parameters/NG/hydrogen/demand_parameters_60pct.xlsx,5564,2026-10-08T14:16:15+00:00,f2f863808441a7320a2f51b72c18a63d217e40db39066a9fc7efdce65b8beb90,current input
+parameters/NG/ammonia/country_parameters_S1.xlsx,5541,2026-09-24T11:29:54+00:00,b4def189ddd3db086d5c9949fdfc1cd1679e7464c7d04cb7a45dc759e5e966b6,current input
+parameters/NG/ammonia/country_parameters_S2.xlsx,5544,2026-09-24T11:29:54+00:00,89ba46b4b346482bcebea3df4b399475fbf9c0a3f1224e1c03467acb69da1640,current input
+parameters/NG/ammonia/country_parameters_S3.xlsx,5540,2026-09-24T11:29:54+00:00,1d3bc2038bdef388740d1237cf3d03985baf2b07895162e6db8354302d9d11f3,current input
+parameters/NG/ammonia/country_parameters_S4.xlsx,5544,2026-09-24T11:29:54+00:00,cfd35eb67f54ded035116ddd8625d3595ba349f667b4bf810763f7e43a451dd8,current input
+parameters/NG/ammonia/demand_parameters_100pct.xlsx,5613,2026-10-08T14:16:20+00:00,2fd9d46d6ee1f0d751bf930160cd6647483b0ec73c2854ab0e84ba585d01085f,current input
+parameters/NG/ammonia/demand_parameters_30pct.xlsx,5611,2026-10-08T14:16:19+00:00,10f0306564bc15173655ddfd3e59ffc00419cb067a12f9b9af67ea28417d208c,current input
+parameters/NG/ammonia/demand_parameters_60pct.xlsx,5610,2026-10-08T14:16:20+00:00,d951774dbcf5f258046c0c024135142248c80c57833089893ef3116252592f4c,current input
+parameters/NG/hydrogen/demand_parameters.xlsx,5183,2026-09-23T13:24:26+00:00,89c6d13ae7ea2499156ffe07b0de35248daf319560a4edc1d6b568ebcf726310,current input
+parameters/NG/ammonia/demand_parameters.xlsx,5181,2026-09-01T15:38:55+00:00,70cc8d86d06338a53bad23da8c3fd1de7ad6e4ae0a518beb10bcb6da8a8469a0,current input
+parameters/NG/hydrogen/conversion_parameters_chapter2.xlsx,9005,2026-09-24T13:08:56+00:00,66bb883c2a8b4eaa7d8ee50ebafa21457c0f763b036bf18bf98ecedf281d9ae5,current input
+parameters/NG/hydrogen/chapter2_parameter_corrections.csv,1155,2026-09-24T13:08:56+00:00,817107de64cf4ab934bf85019f702e3c0fd76568ea81df2e7be3e64cab2a9e1a,current input
+parameters/NG/ammonia/cracker_scenarios.csv,1677,2026-10-08T13:23:17+00:00,24831aa39662ecfe648971d4e0fe137f319226cb3dd18dbb433eaea03fd62949,current input
+parameters/NG/ammonia/receiving_terminal_scenarios.csv,1218,2026-10-08T11:09:37+00:00,5fe9e1f0c52f781b353b1eab70e562d17dc3c9eb53a02c5577dbda324783f30b,current input
+parameters/NG/hydrogen/final_boundary_scenarios.csv,605,2026-10-08T13:09:45+00:00,e77d6742910ff9738886d73b92811da5999a993ad7e51052fdbaf3872b9c26f9,current input
+parameters/NG/cement/chapter2_demand_basis.csv,949,2026-10-08T14:15:57+00:00,8e8a9cfb2ff9f294ce56e670f0806511c43dc0dec54fdd554fa500e282cb322e,current input
+parameters/NG/cement/fuel_counterfactuals.csv,1871,2026-11-20T15:18:44+00:00,664d1617ad19ed1bc7b7bd81a42db255faacda52754148d3f4cae71461b594f9,current input
+parameters/NG/cement/pathway_boundary_register.csv,3887,2026-10-08T13:11:57+00:00,3b587a152882cd7cb02ec8405701c33007106be86fbd9563c97f60a7d1a73654,current input
+parameters/NG/hydrogen/technology_parameters.xlsx,10398,2025-10-28T13:25:52+00:00,f831c90f84ded7fe486dc197053ed2f257788cda4fb0b81e04c2d35aad7b93d9,current input
+parameters/NG/ammonia/technology_parameters.xlsx,10460,2025-10-28T13:28:00+00:00,8bb3491d5fa9c33b1ac8b5053037e642b273aaec5941991fc24f960af05df1c2,current input
+parameters/NG/hydrogen/transport_parameters.xlsx,12496,2025-10-28T13:25:52+00:00,d89bc011633f991a93ceed5f2afa505ec815733459038b2860b136f6d32dbd17,current input
+parameters/NG/ammonia/transport_parameters.xlsx,9271,2026-04-07T10:50:50+00:00,085384bcae7ffe712639aa368173546aede3ccde12d837d71a00a96fb296ef72,current input
+parameters/chapter2/pipeline_corrected/pipeline_parameter_register.csv,9159,2026-10-08T13:46:48+00:00,e2fd9cc469638b2f8240fe0f55ce13278a7252fcfd73121fbe608e0cfb07bf09,current input
+parameters/NG/ammonia/pipeline_parameters.xlsx,12049,2025-10-28T13:28:00+00:00,ef7674e6498c0c2db8d6db2da0c50f69a17eb276651b81e3175bc3e1d2d1d829,core input: NH3 pipeline parameters (unchanged workbook)
+data/NG/hex_final_NG.geojson,349398,2025-10-21T12:28:52+00:00,30a169fae0826260b0f788ad133447643103816097f38e17fdda44d8c5e8b50f,core input: hexagons and GLAES land bounds (untracked; from Geo-X-data-prep see Supplementary Note S3)
+parameters/chapter2/land_eligibility/hex_land_eligibility_sensitivity.csv,37542,2026-10-15T16:35:52+00:00,868267d3e7c5c89162238c72ae9be361a815a62ff8ffbee22dc1827b8a111401,sensitivity input only: stricter-land envelope (forest and corrected slope excluded)

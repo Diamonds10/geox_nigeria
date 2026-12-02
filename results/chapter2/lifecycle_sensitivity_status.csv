@@ -1,0 +1,5 @@
+component,core_treatment,quantified_sensitivity,reason
+renewable H2 construction and upstream supply,excluded,no,No harmonised location- and technology-matched lifecycle inventory in the current evidence package.
+incumbent fuel extraction and transport,excluded,no,"No plant-specific Nigerian supply-chain inventory consistent across petcoke, coal, and gas."
+hydrogen leakage,excluded,no,Delivery-specific leakage rate and agreed climate-characterisation factor are absent.
+ammonia slip and NOx,excluded,no,"Kiln-specific slip, burner, and abatement performance are not established."

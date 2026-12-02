@@ -1,0 +1,32 @@
+scenario:
+  country:
+    - NG
+  weather_year:
+    - 2023
+  plant_type:
+    - ammonia
+years_to_check: 1
+freq: 1H
+generators_dict:
+  solar: []
+  wind: []
+panel: CSi
+turbine: NREL_ReferenceTurbine_2020ATB_4MW
+gen_capacity:
+  solar: 1
+  wind: 4
+  hydro: 1
+  geothermal: 1
+efficiency:
+  hydro: 0.75
+solver: gurobi
+water:
+  has_limit: false
+  freshwater_cost: 0
+  ocean_cost: 0
+  use_freshwater: false
+  annual_limit: 0
+transport:
+  pipeline_construction: true
+  road_construction: true
+currency: euros

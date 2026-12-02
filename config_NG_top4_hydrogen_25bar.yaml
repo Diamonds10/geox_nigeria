@@ -1,0 +1,53 @@
+scenario:
+  country:
+    - NG
+  weather_year:
+    - 2023
+  plant_type:
+    - hydrogen
+  finance_scenario:
+    - S2
+  technology_case:
+    - nature_2023_eur
+  delivery_case:
+    - h2_25bar
+  substitution:
+    - 30pct
+    - 60pct
+    - 100pct
+years_to_check: 1
+freq: 1H
+generators_dict:
+  solar: []
+  wind: []
+panel: CSi
+turbine: NREL_ReferenceTurbine_2020ATB_4MW
+gen_capacity:
+  solar: 1
+  wind: 4
+  hydro: 1
+  geothermal: 1
+efficiency:
+  hydro: 0.75
+solver: gurobi
+solver_options:
+  Method: 2
+  Threads: 1
+  LogToConsole: 0
+  OutputFlag: 0
+plant_optimization:
+  reuse_homogeneous_demand: true
+  batch_count: 4
+water:
+  has_limit: false
+  source_mode: least_cost
+  specific_cost_eur_per_m3: 1.25
+  transport_cost_eur_per_100km_m3: 0.1
+  freshwater_cost: 0
+  ocean_cost: 0
+  use_freshwater: false
+  annual_limit: 0
+transport:
+  pipeline_construction: true
+  road_construction: true
+currency: euros

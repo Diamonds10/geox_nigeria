@@ -1,0 +1,29 @@
+# Inputs
+cutouts/
+data/*
+!data/NG/
+data/NG/*
+!data/NG/hex_final_NG.geojson
+
+# Outputs (large spatial outputs stay untracked; small Chapter 2 tables are tracked)
+resources/
+results/*
+!results/chapter2/
+results/chapter2/*
+!results/chapter2/*.csv
+plots/*
+!plots/chapter2/
+plots/chapter2/*
+
+# Run logs
+logs/
+gurobi.log
+*.log
+
+# Misc
+__pycache__
+.cache/
+**/.DS_Store
+.DS_Store
+temp/
+.snakemake/

@@ -1,0 +1,289 @@
+delivery_case,finance_scenario,substitution_pct,case,plant,delivered_eur_per_kg_h2,best_h3_index,selected_transport_mode,pipeline_size_if_pipeline,distance_km,production_eur_per_kg_h2,nh3_pure_central_eur_per_kg_useful_h2,preferred_route_vs_nh3_pure_central
+h2_25bar,S1,30,nigeria_2023,Obajana Cement,12.130890,8458091ffffffff,trucking,,733.443336,10.111367,11.086924,nh3
+h2_25bar,S1,30,nigeria_2023,Ibese Cement,12.736632,8458159ffffffff,trucking,,754.139810,10.654838,11.264933,nh3
+h2_25bar,S1,30,nigeria_2023,Obu Cement,12.368225,8458091ffffffff,trucking,,812.929732,10.111367,11.227254,nh3
+h2_25bar,S1,30,nigeria_2023,Kalambaina Cement,11.339074,8458153ffffffff,local,,1.479208,11.311732,11.192279,nh3
+h2_25bar,S1,30,ehb_low,Obajana Cement,12.089398,8458091ffffffff,pipeline,Small Pipeline,733.443336,10.111367,11.086924,nh3
+h2_25bar,S1,30,ehb_low,Ibese Cement,12.736632,8458159ffffffff,trucking,,754.139810,10.654838,11.264933,nh3
+h2_25bar,S1,30,ehb_low,Obu Cement,12.368225,8458091ffffffff,trucking,,812.929732,10.111367,11.227254,nh3
+h2_25bar,S1,30,ehb_low,Kalambaina Cement,11.253924,8458159ffffffff,pipeline,Small Pipeline,78.285933,10.654838,11.192279,nh3
+h2_25bar,S1,30,ehb_central,Obajana Cement,12.130890,8458091ffffffff,trucking,,733.443336,10.111367,11.086924,nh3
+h2_25bar,S1,30,ehb_central,Ibese Cement,12.736632,8458159ffffffff,trucking,,754.139810,10.654838,11.264933,nh3
+h2_25bar,S1,30,ehb_central,Obu Cement,12.368225,8458091ffffffff,trucking,,812.929732,10.111367,11.227254,nh3
+h2_25bar,S1,30,ehb_central,Kalambaina Cement,11.280165,845815bffffffff,pipeline,Small Pipeline,44.474297,10.906485,11.192279,nh3
+h2_25bar,S1,30,ehb_high,Obajana Cement,12.130890,8458091ffffffff,trucking,,733.443336,10.111367,11.086924,nh3
+h2_25bar,S1,30,ehb_high,Ibese Cement,12.736632,8458159ffffffff,trucking,,754.139810,10.654838,11.264933,nh3
+h2_25bar,S1,30,ehb_high,Obu Cement,12.368225,8458091ffffffff,trucking,,812.929732,10.111367,11.227254,nh3
+h2_25bar,S1,30,ehb_high,Kalambaina Cement,11.339074,8458153ffffffff,local,,1.479208,11.311732,11.192279,nh3
+h2_25bar,S1,30,pipeline_max_200km,Obajana Cement,12.130890,8458091ffffffff,trucking,,733.443336,10.111367,11.086924,nh3
+h2_25bar,S1,30,pipeline_max_200km,Ibese Cement,12.736632,8458159ffffffff,trucking,,754.139810,10.654838,11.264933,nh3
+h2_25bar,S1,30,pipeline_max_200km,Obu Cement,12.368225,8458091ffffffff,trucking,,812.929732,10.111367,11.227254,nh3
+h2_25bar,S1,30,pipeline_max_200km,Kalambaina Cement,11.339074,8458153ffffffff,local,,1.479208,11.311732,11.192279,nh3
+h2_25bar,S1,30,trucking_only,Obajana Cement,12.130890,8458091ffffffff,trucking,,733.443336,10.111367,11.086924,nh3
+h2_25bar,S1,30,trucking_only,Ibese Cement,12.736632,8458159ffffffff,trucking,,754.139810,10.654838,11.264933,nh3
+h2_25bar,S1,30,trucking_only,Obu Cement,12.368225,8458091ffffffff,trucking,,812.929732,10.111367,11.227254,nh3
+h2_25bar,S1,30,trucking_only,Kalambaina Cement,11.339074,8458153ffffffff,local,,1.479208,11.311732,11.192279,nh3
+h2_25bar,S1,60,nigeria_2023,Obajana Cement,11.871285,8458093ffffffff,pipeline,Small Pipeline,749.635093,10.214597,11.009881,nh3
+h2_25bar,S1,60,nigeria_2023,Ibese Cement,12.690373,8458159ffffffff,trucking,,754.139810,10.654838,11.183837,nh3
+h2_25bar,S1,60,nigeria_2023,Obu Cement,12.310656,8458091ffffffff,trucking,,812.929732,10.111367,11.130844,nh3
+h2_25bar,S1,60,nigeria_2023,Kalambaina Cement,11.147369,8458159ffffffff,pipeline,Small Pipeline,78.285933,10.654838,11.090248,nh3
+h2_25bar,S1,60,ehb_low,Obajana Cement,11.268724,8458093ffffffff,pipeline,Small Pipeline,749.635093,10.214597,11.009881,nh3
+h2_25bar,S1,60,ehb_low,Ibese Cement,12.059661,8458159ffffffff,pipeline,Small Pipeline,754.139810,10.654838,11.183837,nh3
+h2_25bar,S1,60,ehb_low,Obu Cement,12.310656,8458091ffffffff,trucking,,812.929732,10.111367,11.130844,nh3
+h2_25bar,S1,60,ehb_low,Kalambaina Cement,10.971175,8458159ffffffff,pipeline,Small Pipeline,78.285933,10.654838,11.090248,direct_h2
+h2_25bar,S1,60,ehb_central,Obajana Cement,11.333528,8458093ffffffff,pipeline,Small Pipeline,749.635093,10.214597,11.009881,nh3
+h2_25bar,S1,60,ehb_central,Ibese Cement,12.147943,8458159ffffffff,pipeline,Small Pipeline,754.139810,10.654838,11.183837,nh3
+h2_25bar,S1,60,ehb_central,Obu Cement,12.310656,8458091ffffffff,trucking,,812.929732,10.111367,11.130844,nh3
+h2_25bar,S1,60,ehb_central,Kalambaina Cement,10.990125,8458159ffffffff,pipeline,Small Pipeline,78.285933,10.654838,11.090248,direct_h2
+h2_25bar,S1,60,ehb_high,Obajana Cement,11.527939,8458093ffffffff,pipeline,Small Pipeline,749.635093,10.214597,11.009881,nh3
+h2_25bar,S1,60,ehb_high,Ibese Cement,12.412790,8458159ffffffff,pipeline,Small Pipeline,754.139810,10.654838,11.183837,nh3
+h2_25bar,S1,60,ehb_high,Obu Cement,12.310656,8458091ffffffff,trucking,,812.929732,10.111367,11.130844,nh3
+h2_25bar,S1,60,ehb_high,Kalambaina Cement,11.046972,8458159ffffffff,pipeline,Small Pipeline,78.285933,10.654838,11.090248,direct_h2
+h2_25bar,S1,60,pipeline_max_200km,Obajana Cement,12.225287,8458093ffffffff,trucking,,749.635093,10.214597,11.009881,nh3
+h2_25bar,S1,60,pipeline_max_200km,Ibese Cement,12.690373,8458159ffffffff,trucking,,754.139810,10.654838,11.183837,nh3
+h2_25bar,S1,60,pipeline_max_200km,Obu Cement,12.310656,8458091ffffffff,trucking,,812.929732,10.111367,11.130844,nh3
+h2_25bar,S1,60,pipeline_max_200km,Kalambaina Cement,11.147369,8458159ffffffff,pipeline,Small Pipeline,78.285933,10.654838,11.090248,nh3
+h2_25bar,S1,60,trucking_only,Obajana Cement,12.225287,8458093ffffffff,trucking,,749.635093,10.214597,11.009881,nh3
+h2_25bar,S1,60,trucking_only,Ibese Cement,12.690373,8458159ffffffff,trucking,,754.139810,10.654838,11.183837,nh3
+h2_25bar,S1,60,trucking_only,Obu Cement,12.310656,8458091ffffffff,trucking,,812.929732,10.111367,11.130844,nh3
+h2_25bar,S1,60,trucking_only,Kalambaina Cement,11.327399,8458159ffffffff,trucking,,78.285933,10.654838,11.090248,nh3
+h2_25bar,S1,100,nigeria_2023,Obajana Cement,12.579297,8458093ffffffff,pipeline,Medium Pipeline,749.635093,10.734144,10.962630,nh3
+h2_25bar,S1,100,nigeria_2023,Ibese Cement,12.185593,8458093ffffffff,pipeline,Small Pipeline,1090.883753,10.215446,11.136403,nh3
+h2_25bar,S1,100,nigeria_2023,Obu Cement,12.391958,8458541ffffffff,trucking,,890.643372,10.067886,11.070654,nh3
+h2_25bar,S1,100,nigeria_2023,Kalambaina Cement,10.963792,8458159ffffffff,pipeline,Small Pipeline,78.285933,10.654838,11.027805,direct_h2
+h2_25bar,S1,100,ehb_low,Obajana Cement,11.678291,845842dffffffff,pipeline,Medium Pipeline,973.110122,10.398456,10.962630,nh3
+h2_25bar,S1,100,ehb_low,Ibese Cement,11.473146,8458093ffffffff,pipeline,Small Pipeline,1090.883753,10.215446,11.136403,nh3
+h2_25bar,S1,100,ehb_low,Obu Cement,11.774687,8458541ffffffff,pipeline,Small Pipeline,890.643372,10.067886,11.070654,nh3
+h2_25bar,S1,100,ehb_low,Kalambaina Cement,10.858076,8458159ffffffff,pipeline,Small Pipeline,78.285933,10.654838,11.027805,direct_h2
+h2_25bar,S1,100,ehb_central,Obajana Cement,11.779237,845842dffffffff,pipeline,Medium Pipeline,973.110122,10.398456,10.962630,nh3
+h2_25bar,S1,100,ehb_central,Ibese Cement,11.549767,8458093ffffffff,pipeline,Small Pipeline,1090.883753,10.215446,11.136403,nh3
+h2_25bar,S1,100,ehb_central,Obu Cement,11.882477,8458541ffffffff,pipeline,Small Pipeline,890.643372,10.067886,11.070654,nh3
+h2_25bar,S1,100,ehb_central,Kalambaina Cement,10.869445,8458159ffffffff,pipeline,Small Pipeline,78.285933,10.654838,11.027805,direct_h2
+h2_25bar,S1,100,ehb_high,Obajana Cement,11.998519,8458093ffffffff,pipeline,Medium Pipeline,749.635093,10.734144,10.962630,nh3
+h2_25bar,S1,100,ehb_high,Ibese Cement,11.779632,8458093ffffffff,pipeline,Small Pipeline,1090.883753,10.215446,11.136403,nh3
+h2_25bar,S1,100,ehb_high,Obu Cement,12.205086,8458093ffffffff,pipeline,Small Pipeline,828.412999,10.214597,11.070654,nh3
+h2_25bar,S1,100,ehb_high,Kalambaina Cement,10.903554,8458159ffffffff,pipeline,Small Pipeline,78.285933,10.654838,11.027805,direct_h2
+h2_25bar,S1,100,pipeline_max_200km,Obajana Cement,12.720854,8458093ffffffff,trucking,,749.635093,10.734144,10.962630,nh3
+h2_25bar,S1,100,pipeline_max_200km,Ibese Cement,12.874422,8458159ffffffff,trucking,,754.139810,10.864544,11.136403,nh3
+h2_25bar,S1,100,pipeline_max_200km,Obu Cement,12.391958,8458541ffffffff,trucking,,890.643372,10.067886,11.070654,nh3
+h2_25bar,S1,100,pipeline_max_200km,Kalambaina Cement,10.963792,8458159ffffffff,pipeline,Small Pipeline,78.285933,10.654838,11.027805,direct_h2
+h2_25bar,S1,100,trucking_only,Obajana Cement,12.720854,8458093ffffffff,trucking,,749.635093,10.734144,10.962630,nh3
+h2_25bar,S1,100,trucking_only,Ibese Cement,12.874422,8458159ffffffff,trucking,,754.139810,10.864544,11.136403,nh3
+h2_25bar,S1,100,trucking_only,Obu Cement,12.391958,8458541ffffffff,trucking,,890.643372,10.067886,11.070654,nh3
+h2_25bar,S1,100,trucking_only,Kalambaina Cement,11.290303,8458159ffffffff,trucking,,78.285933,10.654838,11.027805,nh3
+h2_25bar,S2,30,nigeria_2023,Obajana Cement,8.480567,8458091ffffffff,trucking,,733.443336,6.649152,7.566398,nh3
+h2_25bar,S2,30,nigeria_2023,Ibese Cement,8.890871,8458159ffffffff,trucking,,754.139810,7.006533,7.724015,nh3
+h2_25bar,S2,30,nigeria_2023,Obu Cement,8.654422,84580e1ffffffff,trucking,,697.736288,6.838543,7.668728,nh3
+h2_25bar,S2,30,nigeria_2023,Kalambaina Cement,7.465843,8458153ffffffff,local,,1.479208,7.438501,7.628378,direct_h2
+h2_25bar,S2,30,ehb_low,Obajana Cement,7.909177,8458091ffffffff,pipeline,Small Pipeline,733.443336,6.649152,7.566398,nh3
+h2_25bar,S2,30,ehb_low,Ibese Cement,8.728924,8458159ffffffff,pipeline,Small Pipeline,754.139810,7.006533,7.724015,nh3
+h2_25bar,S2,30,ehb_low,Obu Cement,8.654422,84580e1ffffffff,trucking,,697.736288,6.838543,7.668728,nh3
+h2_25bar,S2,30,ehb_low,Kalambaina Cement,7.391034,8458159ffffffff,pipeline,Small Pipeline,78.285933,7.006533,7.628378,direct_h2
+h2_25bar,S2,30,ehb_central,Obajana Cement,7.987535,8458091ffffffff,pipeline,Small Pipeline,733.443336,6.649152,7.566398,nh3
+h2_25bar,S2,30,ehb_central,Ibese Cement,8.838028,8458159ffffffff,pipeline,Small Pipeline,754.139810,7.006533,7.724015,nh3
+h2_25bar,S2,30,ehb_central,Obu Cement,8.654422,84580e1ffffffff,trucking,,697.736288,6.838543,7.668728,nh3
+h2_25bar,S2,30,ehb_central,Kalambaina Cement,7.414453,8458159ffffffff,pipeline,Small Pipeline,78.285933,7.006533,7.628378,direct_h2
+h2_25bar,S2,30,ehb_high,Obajana Cement,8.222609,8458091ffffffff,pipeline,Small Pipeline,733.443336,6.649152,7.566398,nh3
+h2_25bar,S2,30,ehb_high,Ibese Cement,8.890871,8458159ffffffff,trucking,,754.139810,7.006533,7.724015,nh3
+h2_25bar,S2,30,ehb_high,Obu Cement,8.654422,84580e1ffffffff,trucking,,697.736288,6.838543,7.668728,nh3
+h2_25bar,S2,30,ehb_high,Kalambaina Cement,7.455475,845815bffffffff,pipeline,Small Pipeline,44.474297,7.172014,7.628378,direct_h2
+h2_25bar,S2,30,pipeline_max_200km,Obajana Cement,8.480567,8458091ffffffff,trucking,,733.443336,6.649152,7.566398,nh3
+h2_25bar,S2,30,pipeline_max_200km,Ibese Cement,8.890871,8458159ffffffff,trucking,,754.139810,7.006533,7.724015,nh3
+h2_25bar,S2,30,pipeline_max_200km,Obu Cement,8.654422,84580e1ffffffff,trucking,,697.736288,6.838543,7.668728,nh3
+h2_25bar,S2,30,pipeline_max_200km,Kalambaina Cement,7.465843,8458153ffffffff,local,,1.479208,7.438501,7.628378,direct_h2
+h2_25bar,S2,30,trucking_only,Obajana Cement,8.480567,8458091ffffffff,trucking,,733.443336,6.649152,7.566398,nh3
+h2_25bar,S2,30,trucking_only,Ibese Cement,8.890871,8458159ffffffff,trucking,,754.139810,7.006533,7.724015,nh3
+h2_25bar,S2,30,trucking_only,Obu Cement,8.654422,84580e1ffffffff,trucking,,697.736288,6.838543,7.668728,nh3
+h2_25bar,S2,30,trucking_only,Kalambaina Cement,7.465843,8458153ffffffff,local,,1.479208,7.438501,7.628378,direct_h2
+h2_25bar,S2,60,nigeria_2023,Obajana Cement,7.776574,8458093ffffffff,pipeline,Small Pipeline,749.635093,6.717035,7.513011,nh3
+h2_25bar,S2,60,nigeria_2023,Ibese Cement,8.418728,8458159ffffffff,pipeline,Small Pipeline,754.139810,7.006533,7.668698,nh3
+h2_25bar,S2,60,nigeria_2023,Obu Cement,8.642177,8458091ffffffff,trucking,,812.929732,6.649152,7.602850,nh3
+h2_25bar,S2,60,nigeria_2023,Kalambaina Cement,7.324453,8458159ffffffff,pipeline,Small Pipeline,78.285933,7.006533,7.558643,direct_h2
+h2_25bar,S2,60,ehb_low,Obajana Cement,7.404234,8458093ffffffff,pipeline,Small Pipeline,749.635093,6.717035,7.513011,direct_h2
+h2_25bar,S2,60,ehb_low,Ibese Cement,7.911489,8458159ffffffff,pipeline,Small Pipeline,754.139810,7.006533,7.668698,nh3
+h2_25bar,S2,60,ehb_low,Obu Cement,8.259659,8458091ffffffff,pipeline,Small Pipeline,812.929732,6.649152,7.602850,nh3
+h2_25bar,S2,60,ehb_low,Kalambaina Cement,7.215578,8458159ffffffff,pipeline,Small Pipeline,78.285933,7.006533,7.558643,direct_h2
+h2_25bar,S2,60,ehb_central,Obajana Cement,7.444278,8458093ffffffff,pipeline,Small Pipeline,749.635093,6.717035,7.513011,direct_h2
+h2_25bar,S2,60,ehb_central,Ibese Cement,7.966041,8458159ffffffff,pipeline,Small Pipeline,754.139810,7.006533,7.668698,nh3
+h2_25bar,S2,60,ehb_central,Obu Cement,8.360984,8458091ffffffff,pipeline,Small Pipeline,812.929732,6.649152,7.602850,nh3
+h2_25bar,S2,60,ehb_central,Kalambaina Cement,7.227288,8458159ffffffff,pipeline,Small Pipeline,78.285933,7.006533,7.558643,direct_h2
+h2_25bar,S2,60,ehb_high,Obajana Cement,7.564410,8458093ffffffff,pipeline,Small Pipeline,749.635093,6.717035,7.513011,nh3
+h2_25bar,S2,60,ehb_high,Ibese Cement,8.129697,8458159ffffffff,pipeline,Small Pipeline,754.139810,7.006533,7.668698,nh3
+h2_25bar,S2,60,ehb_high,Obu Cement,8.624214,8458033ffffffff,pipeline,Small Pipeline,661.294468,6.979315,7.602850,nh3
+h2_25bar,S2,60,ehb_high,Kalambaina Cement,7.262415,8458159ffffffff,pipeline,Small Pipeline,78.285933,7.006533,7.558643,direct_h2
+h2_25bar,S2,60,pipeline_max_200km,Obajana Cement,8.546630,8458093ffffffff,trucking,,749.635093,6.717035,7.513011,nh3
+h2_25bar,S2,60,pipeline_max_200km,Ibese Cement,8.856013,8458159ffffffff,trucking,,754.139810,7.006533,7.668698,nh3
+h2_25bar,S2,60,pipeline_max_200km,Obu Cement,8.642177,8458091ffffffff,trucking,,812.929732,6.649152,7.602850,nh3
+h2_25bar,S2,60,pipeline_max_200km,Kalambaina Cement,7.324453,8458159ffffffff,pipeline,Small Pipeline,78.285933,7.006533,7.558643,direct_h2
+h2_25bar,S2,60,trucking_only,Obajana Cement,8.546630,8458093ffffffff,trucking,,749.635093,6.717035,7.513011,nh3
+h2_25bar,S2,60,trucking_only,Ibese Cement,8.856013,8458159ffffffff,trucking,,754.139810,7.006533,7.668698,nh3
+h2_25bar,S2,60,trucking_only,Obu Cement,8.642177,8458091ffffffff,trucking,,812.929732,6.649152,7.602850,nh3
+h2_25bar,S2,60,trucking_only,Kalambaina Cement,7.465843,8458153ffffffff,local,,1.479208,7.438501,7.558643,direct_h2
+h2_25bar,S2,100,nigeria_2023,Obajana Cement,8.237539,8458093ffffffff,pipeline,Medium Pipeline,749.635093,7.058685,7.480259,nh3
+h2_25bar,S2,100,nigeria_2023,Ibese Cement,7.981691,8458093ffffffff,pipeline,Small Pipeline,1090.883753,6.717593,7.636948,nh3
+h2_25bar,S2,100,nigeria_2023,Obu Cement,8.274306,84580e5ffffffff,pipeline,Small Pipeline,659.541523,6.996622,7.561382,nh3
+h2_25bar,S2,100,nigeria_2023,Kalambaina Cement,7.210721,8458159ffffffff,pipeline,Small Pipeline,78.285933,7.006533,7.515986,direct_h2
+h2_25bar,S2,100,ehb_low,Obajana Cement,7.675884,845842dffffffff,pipeline,Medium Pipeline,973.110122,6.837939,7.480259,nh3
+h2_25bar,S2,100,ehb_low,Ibese Cement,7.541449,8458093ffffffff,pipeline,Small Pipeline,1090.883753,6.717593,7.636948,direct_h2
+h2_25bar,S2,100,ehb_low,Obu Cement,7.717035,8458541ffffffff,pipeline,Small Pipeline,890.643372,6.620559,7.561382,nh3
+h2_25bar,S2,100,ehb_low,Kalambaina Cement,7.145396,8458159ffffffff,pipeline,Small Pipeline,78.285933,7.006533,7.515986,direct_h2
+h2_25bar,S2,100,ehb_central,Obajana Cement,7.738262,845842dffffffff,pipeline,Medium Pipeline,973.110122,6.837939,7.480259,nh3
+h2_25bar,S2,100,ehb_central,Ibese Cement,7.588796,8458093ffffffff,pipeline,Small Pipeline,1090.883753,6.717593,7.636948,direct_h2
+h2_25bar,S2,100,ehb_central,Obu Cement,7.783642,8458541ffffffff,pipeline,Small Pipeline,890.643372,6.620559,7.561382,nh3
+h2_25bar,S2,100,ehb_central,Kalambaina Cement,7.152421,8458159ffffffff,pipeline,Small Pipeline,78.285933,7.006533,7.515986,direct_h2
+h2_25bar,S2,100,ehb_high,Obajana Cement,7.878660,8458093ffffffff,pipeline,Medium Pipeline,749.635093,7.058685,7.480259,nh3
+h2_25bar,S2,100,ehb_high,Ibese Cement,7.730836,8458093ffffffff,pipeline,Small Pipeline,1090.883753,6.717593,7.636948,nh3
+h2_25bar,S2,100,ehb_high,Obu Cement,7.983462,8458541ffffffff,pipeline,Small Pipeline,890.643372,6.620559,7.561382,nh3
+h2_25bar,S2,100,ehb_high,Kalambaina Cement,7.173498,8458159ffffffff,pipeline,Small Pipeline,78.285933,7.006533,7.515986,direct_h2
+h2_25bar,S2,100,pipeline_max_200km,Obajana Cement,8.870218,8458093ffffffff,trucking,,749.635093,7.058685,7.480259,nh3
+h2_25bar,S2,100,pipeline_max_200km,Ibese Cement,8.974880,8458159ffffffff,trucking,,754.139810,7.144435,7.636948,nh3
+h2_25bar,S2,100,pipeline_max_200km,Obu Cement,8.668503,84580e5ffffffff,trucking,,659.541523,6.996622,7.561382,nh3
+h2_25bar,S2,100,pipeline_max_200km,Kalambaina Cement,7.210721,8458159ffffffff,pipeline,Small Pipeline,78.285933,7.006533,7.515986,direct_h2
+h2_25bar,S2,100,trucking_only,Obajana Cement,8.870218,8458093ffffffff,trucking,,749.635093,7.058685,7.480259,nh3
+h2_25bar,S2,100,trucking_only,Ibese Cement,8.974880,8458159ffffffff,trucking,,754.139810,7.144435,7.636948,nh3
+h2_25bar,S2,100,trucking_only,Obu Cement,8.668503,84580e5ffffffff,trucking,,659.541523,6.996622,7.561382,nh3
+h2_25bar,S2,100,trucking_only,Kalambaina Cement,7.465843,8458153ffffffff,local,,1.479208,7.438501,7.515986,direct_h2
+h2_25bar,S3,30,nigeria_2023,Obajana Cement,10.486655,8458091ffffffff,trucking,,733.443336,8.551572,9.501190,nh3
+h2_25bar,S3,30,nigeria_2023,Ibese Cement,11.004356,8458159ffffffff,trucking,,754.139810,9.011205,9.670066,nh3
+h2_25bar,S3,30,nigeria_2023,Obu Cement,10.709458,8458091ffffffff,trucking,,812.929732,8.551572,9.624480,nh3
+h2_25bar,S3,30,nigeria_2023,Kalambaina Cement,9.594108,8458153ffffffff,local,,1.479208,9.566766,9.587091,nh3
+h2_25bar,S3,30,ehb_low,Obajana Cement,10.212751,8458091ffffffff,pipeline,Small Pipeline,733.443336,8.551572,9.501190,nh3
+h2_25bar,S3,30,ehb_low,Ibese Cement,11.004356,8458159ffffffff,trucking,,754.139810,9.011205,9.670066,nh3
+h2_25bar,S3,30,ehb_low,Obu Cement,10.709458,8458091ffffffff,trucking,,812.929732,8.551572,9.624480,nh3
+h2_25bar,S3,30,ehb_low,Kalambaina Cement,9.515597,8458159ffffffff,pipeline,Small Pipeline,78.285933,9.011205,9.587091,direct_h2
+h2_25bar,S3,30,ehb_central,Obajana Cement,10.318201,8458091ffffffff,pipeline,Small Pipeline,733.443336,8.551572,9.501190,nh3
+h2_25bar,S3,30,ehb_central,Ibese Cement,11.004356,8458159ffffffff,trucking,,754.139810,9.011205,9.670066,nh3
+h2_25bar,S3,30,ehb_central,Obu Cement,10.709458,8458091ffffffff,trucking,,812.929732,8.551572,9.624480,nh3
+h2_25bar,S3,30,ehb_central,Kalambaina Cement,9.540291,845815bffffffff,pipeline,Small Pipeline,44.474297,9.224033,9.587091,direct_h2
+h2_25bar,S3,30,ehb_high,Obajana Cement,10.486655,8458091ffffffff,trucking,,733.443336,8.551572,9.501190,nh3
+h2_25bar,S3,30,ehb_high,Ibese Cement,11.004356,8458159ffffffff,trucking,,754.139810,9.011205,9.670066,nh3
+h2_25bar,S3,30,ehb_high,Obu Cement,10.709458,8458091ffffffff,trucking,,812.929732,8.551572,9.624480,nh3
+h2_25bar,S3,30,ehb_high,Kalambaina Cement,9.594002,845815bffffffff,pipeline,Small Pipeline,44.474297,9.224033,9.587091,nh3
+h2_25bar,S3,30,pipeline_max_200km,Obajana Cement,10.486655,8458091ffffffff,trucking,,733.443336,8.551572,9.501190,nh3
+h2_25bar,S3,30,pipeline_max_200km,Ibese Cement,11.004356,8458159ffffffff,trucking,,754.139810,9.011205,9.670066,nh3
+h2_25bar,S3,30,pipeline_max_200km,Obu Cement,10.709458,8458091ffffffff,trucking,,812.929732,8.551572,9.624480,nh3
+h2_25bar,S3,30,pipeline_max_200km,Kalambaina Cement,9.594108,8458153ffffffff,local,,1.479208,9.566766,9.587091,nh3
+h2_25bar,S3,30,trucking_only,Obajana Cement,10.486655,8458091ffffffff,trucking,,733.443336,8.551572,9.501190,nh3
+h2_25bar,S3,30,trucking_only,Ibese Cement,11.004356,8458159ffffffff,trucking,,754.139810,9.011205,9.670066,nh3
+h2_25bar,S3,30,trucking_only,Obu Cement,10.709458,8458091ffffffff,trucking,,812.929732,8.551572,9.624480,nh3
+h2_25bar,S3,30,trucking_only,Kalambaina Cement,9.594108,8458153ffffffff,local,,1.479208,9.566766,9.587091,nh3
+h2_25bar,S3,60,nigeria_2023,Obajana Cement,10.032154,8458093ffffffff,pipeline,Small Pipeline,749.635093,8.638877,9.434756,nh3
+h2_25bar,S3,60,nigeria_2023,Ibese Cement,10.878054,8458159ffffffff,pipeline,Small Pipeline,754.139810,9.011205,9.600530,nh3
+h2_25bar,S3,60,nigeria_2023,Obu Cement,10.658276,8458091ffffffff,trucking,,812.929732,8.551572,9.541763,nh3
+h2_25bar,S3,60,nigeria_2023,Kalambaina Cement,9.426713,8458159ffffffff,pipeline,Small Pipeline,78.285933,9.011205,9.499542,direct_h2
+h2_25bar,S3,60,ehb_low,Obajana Cement,9.531081,8458093ffffffff,pipeline,Small Pipeline,749.635093,8.638877,9.434756,nh3
+h2_25bar,S3,60,ehb_low,Ibese Cement,10.195440,8458159ffffffff,pipeline,Small Pipeline,754.139810,9.011205,9.600530,nh3
+h2_25bar,S3,60,ehb_low,Obu Cement,10.658276,8458091ffffffff,trucking,,812.929732,8.551572,9.541763,nh3
+h2_25bar,S3,60,ehb_low,Kalambaina Cement,9.280196,8458159ffffffff,pipeline,Small Pipeline,78.285933,9.011205,9.499542,direct_h2
+h2_25bar,S3,60,ehb_central,Obajana Cement,9.584970,8458093ffffffff,pipeline,Small Pipeline,749.635093,8.638877,9.434756,nh3
+h2_25bar,S3,60,ehb_central,Ibese Cement,10.268853,8458159ffffffff,pipeline,Small Pipeline,754.139810,9.011205,9.600530,nh3
+h2_25bar,S3,60,ehb_central,Obu Cement,10.658276,8458091ffffffff,trucking,,812.929732,8.551572,9.541763,nh3
+h2_25bar,S3,60,ehb_central,Kalambaina Cement,9.295953,8458159ffffffff,pipeline,Small Pipeline,78.285933,9.011205,9.499542,direct_h2
+h2_25bar,S3,60,ehb_high,Obajana Cement,9.746637,8458093ffffffff,pipeline,Small Pipeline,749.635093,8.638877,9.434756,nh3
+h2_25bar,S3,60,ehb_high,Ibese Cement,10.489092,8458159ffffffff,pipeline,Small Pipeline,754.139810,9.011205,9.600530,nh3
+h2_25bar,S3,60,ehb_high,Obu Cement,10.658276,8458091ffffffff,trucking,,812.929732,8.551572,9.541763,nh3
+h2_25bar,S3,60,ehb_high,Kalambaina Cement,9.343226,8458159ffffffff,pipeline,Small Pipeline,78.285933,9.011205,9.499542,direct_h2
+h2_25bar,S3,60,pipeline_max_200km,Obajana Cement,10.568296,8458093ffffffff,trucking,,749.635093,8.638877,9.434756,nh3
+h2_25bar,S3,60,pipeline_max_200km,Ibese Cement,10.963235,8458159ffffffff,trucking,,754.139810,9.011205,9.600530,nh3
+h2_25bar,S3,60,pipeline_max_200km,Obu Cement,10.658276,8458091ffffffff,trucking,,812.929732,8.551572,9.541763,nh3
+h2_25bar,S3,60,pipeline_max_200km,Kalambaina Cement,9.426713,8458159ffffffff,pipeline,Small Pipeline,78.285933,9.011205,9.499542,direct_h2
+h2_25bar,S3,60,trucking_only,Obajana Cement,10.568296,8458093ffffffff,trucking,,749.635093,8.638877,9.434756,nh3
+h2_25bar,S3,60,trucking_only,Ibese Cement,10.963235,8458159ffffffff,trucking,,754.139810,9.011205,9.600530,nh3
+h2_25bar,S3,60,trucking_only,Obu Cement,10.658276,8458091ffffffff,trucking,,812.929732,8.551572,9.541763,nh3
+h2_25bar,S3,60,trucking_only,Kalambaina Cement,9.594108,8458153ffffffff,local,,1.479208,9.566766,9.499542,nh3
+h2_25bar,S3,100,nigeria_2023,Obajana Cement,10.629344,8458093ffffffff,pipeline,Medium Pipeline,749.635093,9.078278,9.394007,nh3
+h2_25bar,S3,100,nigeria_2023,Ibese Cement,10.298294,8458093ffffffff,pipeline,Small Pipeline,1090.883753,8.639595,9.560131,nh3
+h2_25bar,S3,100,nigeria_2023,Obu Cement,10.687220,84580e5ffffffff,pipeline,Small Pipeline,659.541523,8.998458,9.489969,nh3
+h2_25bar,S3,100,nigeria_2023,Kalambaina Cement,9.273946,8458159ffffffff,pipeline,Small Pipeline,78.285933,9.011205,9.445972,direct_h2
+h2_25bar,S3,100,ehb_low,Obajana Cement,9.878938,845842dffffffff,pipeline,Medium Pipeline,973.110122,8.794373,9.394007,nh3
+h2_25bar,S3,100,ehb_low,Ibese Cement,9.705842,8458093ffffffff,pipeline,Small Pipeline,1090.883753,8.639595,9.560131,nh3
+h2_25bar,S3,100,ehb_low,Obu Cement,9.952267,8458541ffffffff,pipeline,Small Pipeline,890.643372,8.514798,9.489969,nh3
+h2_25bar,S3,100,ehb_low,Kalambaina Cement,9.186035,8458159ffffffff,pipeline,Small Pipeline,78.285933,9.011205,9.445972,direct_h2
+h2_25bar,S3,100,ehb_central,Obajana Cement,9.962883,845842dffffffff,pipeline,Medium Pipeline,973.110122,8.794373,9.394007,nh3
+h2_25bar,S3,100,ehb_central,Ibese Cement,9.769559,8458093ffffffff,pipeline,Small Pipeline,1090.883753,8.639595,9.560131,nh3
+h2_25bar,S3,100,ehb_central,Obu Cement,10.041902,8458541ffffffff,pipeline,Small Pipeline,890.643372,8.514798,9.489969,nh3
+h2_25bar,S3,100,ehb_central,Kalambaina Cement,9.195489,8458159ffffffff,pipeline,Small Pipeline,78.285933,9.011205,9.445972,direct_h2
+h2_25bar,S3,100,ehb_high,Obajana Cement,10.146385,8458093ffffffff,pipeline,Medium Pipeline,749.635093,9.078278,9.394007,nh3
+h2_25bar,S3,100,ehb_high,Ibese Cement,9.960708,8458093ffffffff,pipeline,Small Pipeline,1090.883753,8.639595,9.560131,nh3
+h2_25bar,S3,100,ehb_high,Obu Cement,10.310807,8458541ffffffff,pipeline,Small Pipeline,890.643372,8.514798,9.489969,nh3
+h2_25bar,S3,100,ehb_high,Kalambaina Cement,9.223853,8458159ffffffff,pipeline,Small Pipeline,78.285933,9.011205,9.445972,direct_h2
+h2_25bar,S3,100,pipeline_max_200km,Obajana Cement,10.986384,8458093ffffffff,trucking,,749.635093,9.078278,9.394007,nh3
+h2_25bar,S3,100,pipeline_max_200km,Ibese Cement,11.117920,8458159ffffffff,trucking,,754.139810,9.188562,9.560131,nh3
+h2_25bar,S3,100,pipeline_max_200km,Obu Cement,10.742421,8458093ffffffff,trucking,,828.412999,8.638877,9.489969,nh3
+h2_25bar,S3,100,pipeline_max_200km,Kalambaina Cement,9.273946,8458159ffffffff,pipeline,Small Pipeline,78.285933,9.011205,9.445972,direct_h2
+h2_25bar,S3,100,trucking_only,Obajana Cement,10.986384,8458093ffffffff,trucking,,749.635093,9.078278,9.394007,nh3
+h2_25bar,S3,100,trucking_only,Ibese Cement,11.117920,8458159ffffffff,trucking,,754.139810,9.188562,9.560131,nh3
+h2_25bar,S3,100,trucking_only,Obu Cement,10.742421,8458093ffffffff,trucking,,828.412999,8.638877,9.489969,nh3
+h2_25bar,S3,100,trucking_only,Kalambaina Cement,9.594108,8458153ffffffff,local,,1.479208,9.566766,9.445972,nh3
+h2_25bar,S4,30,nigeria_2023,Obajana Cement,6.790029,8458033ffffffff,pipeline,Small Pipeline,584.229669,5.576496,6.206837,nh3
+h2_25bar,S4,30,nigeria_2023,Ibese Cement,7.182691,845891bffffffff,pipeline,Small Pipeline,61.871446,6.986986,6.356427,nh3
+h2_25bar,S4,30,nigeria_2023,Obu Cement,7.201684,84580e1ffffffff,trucking,,697.736288,5.464019,6.294403,nh3
+h2_25bar,S4,30,nigeria_2023,Kalambaina Cement,5.970730,8458153ffffffff,local,,1.479208,5.943388,6.252019,direct_h2
+h2_25bar,S4,30,ehb_low,Obajana Cement,6.282884,8458091ffffffff,pipeline,Small Pipeline,733.443336,5.312695,6.206837,nh3
+h2_25bar,S4,30,ehb_low,Ibese Cement,6.917074,8458159ffffffff,pipeline,Small Pipeline,754.139810,5.598244,6.356427,nh3
+h2_25bar,S4,30,ehb_low,Obu Cement,7.173488,8458ab7ffffffff,pipeline,Small Pipeline,118.808451,6.802187,6.294403,nh3
+h2_25bar,S4,30,ehb_low,Kalambaina Cement,5.896124,8458159ffffffff,pipeline,Small Pipeline,78.285933,5.598244,6.252019,direct_h2
+h2_25bar,S4,30,ehb_central,Obajana Cement,6.341637,8458091ffffffff,pipeline,Small Pipeline,733.443336,5.312695,6.206837,nh3
+h2_25bar,S4,30,ehb_central,Ibese Cement,6.998880,8458159ffffffff,pipeline,Small Pipeline,754.139810,5.598244,6.356427,nh3
+h2_25bar,S4,30,ehb_central,Obu Cement,7.195694,8458ab7ffffffff,pipeline,Small Pipeline,118.808451,6.802187,6.294403,nh3
+h2_25bar,S4,30,ehb_central,Kalambaina Cement,5.913683,8458159ffffffff,pipeline,Small Pipeline,78.285933,5.598244,6.252019,direct_h2
+h2_25bar,S4,30,ehb_high,Obajana Cement,6.517896,8458091ffffffff,pipeline,Small Pipeline,733.443336,5.312695,6.206837,nh3
+h2_25bar,S4,30,ehb_high,Ibese Cement,7.147131,845891bffffffff,pipeline,Small Pipeline,61.871446,6.986986,6.356427,nh3
+h2_25bar,S4,30,ehb_high,Obu Cement,7.201684,84580e1ffffffff,trucking,,697.736288,5.464019,6.294403,nh3
+h2_25bar,S4,30,ehb_high,Kalambaina Cement,5.951400,845815bffffffff,pipeline,Small Pipeline,44.474297,5.730464,6.252019,direct_h2
+h2_25bar,S4,30,pipeline_max_200km,Obajana Cement,6.963594,8458ab7ffffffff,pipeline,Small Pipeline,65.915675,6.802187,6.206837,nh3
+h2_25bar,S4,30,pipeline_max_200km,Ibese Cement,7.182691,845891bffffffff,pipeline,Small Pipeline,61.871446,6.986986,6.356427,nh3
+h2_25bar,S4,30,pipeline_max_200km,Obu Cement,7.201684,84580e1ffffffff,trucking,,697.736288,5.464019,6.294403,nh3
+h2_25bar,S4,30,pipeline_max_200km,Kalambaina Cement,5.970730,8458153ffffffff,local,,1.479208,5.943388,6.252019,direct_h2
+h2_25bar,S4,30,trucking_only,Obajana Cement,7.061330,8458033ffffffff,trucking,,584.229669,5.576496,6.206837,nh3
+h2_25bar,S4,30,trucking_only,Ibese Cement,7.404518,8458159ffffffff,trucking,,754.139810,5.598244,6.356427,nh3
+h2_25bar,S4,30,trucking_only,Obu Cement,7.201684,84580e1ffffffff,trucking,,697.736288,5.464019,6.294403,nh3
+h2_25bar,S4,30,trucking_only,Kalambaina Cement,5.970730,8458153ffffffff,local,,1.479208,5.943388,6.252019,direct_h2
+h2_25bar,S4,60,nigeria_2023,Obajana Cement,6.185196,8458093ffffffff,pipeline,Small Pipeline,749.635093,5.366933,6.162628,nh3
+h2_25bar,S4,60,nigeria_2023,Ibese Cement,6.681747,8458159ffffffff,pipeline,Small Pipeline,754.139810,5.598244,6.311110,nh3
+h2_25bar,S4,60,nigeria_2023,Obu Cement,7.109607,8458ab7ffffffff,pipeline,Small Pipeline,118.808451,6.802187,6.240371,nh3
+h2_25bar,S4,60,nigeria_2023,Kalambaina Cement,5.845613,8458159ffffffff,pipeline,Small Pipeline,78.285933,5.598244,6.194814,direct_h2
+h2_25bar,S4,60,ehb_low,Obajana Cement,5.906015,8458093ffffffff,pipeline,Small Pipeline,749.635093,5.366933,6.162628,direct_h2
+h2_25bar,S4,60,ehb_low,Ibese Cement,6.301418,8458159ffffffff,pipeline,Small Pipeline,754.139810,5.598244,6.311110,direct_h2
+h2_25bar,S4,60,ehb_low,Obu Cement,6.548417,8458091ffffffff,pipeline,Small Pipeline,812.929732,5.312695,6.240371,nh3
+h2_25bar,S4,60,ehb_low,Kalambaina Cement,5.763978,8458159ffffffff,pipeline,Small Pipeline,78.285933,5.598244,6.194814,direct_h2
+h2_25bar,S4,60,ehb_central,Obajana Cement,5.936040,8458093ffffffff,pipeline,Small Pipeline,749.635093,5.366933,6.162628,direct_h2
+h2_25bar,S4,60,ehb_central,Ibese Cement,6.342322,8458159ffffffff,pipeline,Small Pipeline,754.139810,5.598244,6.311110,nh3
+h2_25bar,S4,60,ehb_central,Obu Cement,6.624390,8458091ffffffff,pipeline,Small Pipeline,812.929732,5.312695,6.240371,nh3
+h2_25bar,S4,60,ehb_central,Kalambaina Cement,5.772758,8458159ffffffff,pipeline,Small Pipeline,78.285933,5.598244,6.194814,direct_h2
+h2_25bar,S4,60,ehb_high,Obajana Cement,6.026115,8458093ffffffff,pipeline,Small Pipeline,749.635093,5.366933,6.162628,direct_h2
+h2_25bar,S4,60,ehb_high,Ibese Cement,6.465031,8458159ffffffff,pipeline,Small Pipeline,754.139810,5.598244,6.311110,nh3
+h2_25bar,S4,60,ehb_high,Obu Cement,6.834028,8458033ffffffff,pipeline,Small Pipeline,661.294468,5.576496,6.240371,nh3
+h2_25bar,S4,60,ehb_high,Kalambaina Cement,5.799096,8458159ffffffff,pipeline,Small Pipeline,78.285933,5.598244,6.194814,direct_h2
+h2_25bar,S4,60,pipeline_max_200km,Obajana Cement,7.124833,8458093ffffffff,trucking,,749.635093,5.366933,6.162628,nh3
+h2_25bar,S4,60,pipeline_max_200km,Ibese Cement,7.374093,8458159ffffffff,trucking,,754.139810,5.598244,6.311110,nh3
+h2_25bar,S4,60,pipeline_max_200km,Obu Cement,7.109607,8458ab7ffffffff,pipeline,Small Pipeline,118.808451,6.802187,6.240371,nh3
+h2_25bar,S4,60,pipeline_max_200km,Kalambaina Cement,5.845613,8458159ffffffff,pipeline,Small Pipeline,78.285933,5.598244,6.194814,direct_h2
+h2_25bar,S4,60,trucking_only,Obajana Cement,7.124833,8458093ffffffff,trucking,,749.635093,5.366933,6.162628,nh3
+h2_25bar,S4,60,trucking_only,Ibese Cement,7.374093,8458159ffffffff,trucking,,754.139810,5.598244,6.311110,nh3
+h2_25bar,S4,60,trucking_only,Obu Cement,7.210722,8458033ffffffff,trucking,,661.294468,5.576496,6.240371,nh3
+h2_25bar,S4,60,trucking_only,Kalambaina Cement,5.970730,8458153ffffffff,local,,1.479208,5.943388,6.194814,direct_h2
+h2_25bar,S4,100,nigeria_2023,Obajana Cement,6.549919,8458093ffffffff,pipeline,Medium Pipeline,749.635093,5.639913,6.135503,nh3
+h2_25bar,S4,100,nigeria_2023,Ibese Cement,6.346200,8458093ffffffff,pipeline,Small Pipeline,1090.883753,5.367379,6.285445,nh3
+h2_25bar,S4,100,nigeria_2023,Obu Cement,6.570820,84580e5ffffffff,pipeline,Small Pipeline,659.541523,5.590324,6.206165,nh3
+h2_25bar,S4,100,nigeria_2023,Kalambaina Cement,5.760101,8458159ffffffff,pipeline,Small Pipeline,78.285933,5.598244,6.159833,direct_h2
+h2_25bar,S4,100,ehb_low,Obajana Cement,6.123671,845842dffffffff,pipeline,Medium Pipeline,973.110122,5.463536,6.135503,direct_h2
+h2_25bar,S4,100,ehb_low,Ibese Cement,6.016107,8458093ffffffff,pipeline,Small Pipeline,1090.883753,5.367379,6.285445,direct_h2
+h2_25bar,S4,100,ehb_low,Obu Cement,6.139958,8458541ffffffff,pipeline,Small Pipeline,890.643372,5.289849,6.206165,direct_h2
+h2_25bar,S4,100,ehb_low,Kalambaina Cement,5.711120,8458159ffffffff,pipeline,Small Pipeline,78.285933,5.598244,6.159833,direct_h2
+h2_25bar,S4,100,ehb_central,Obajana Cement,6.170442,845842dffffffff,pipeline,Medium Pipeline,973.110122,5.463536,6.135503,nh3
+h2_25bar,S4,100,ehb_central,Ibese Cement,6.051608,8458093ffffffff,pipeline,Small Pipeline,1090.883753,5.367379,6.285445,direct_h2
+h2_25bar,S4,100,ehb_central,Obu Cement,6.189899,8458541ffffffff,pipeline,Small Pipeline,890.643372,5.289849,6.206165,direct_h2
+h2_25bar,S4,100,ehb_central,Kalambaina Cement,5.716388,8458159ffffffff,pipeline,Small Pipeline,78.285933,5.598244,6.159833,direct_h2
+h2_25bar,S4,100,ehb_high,Obajana Cement,6.280832,8458093ffffffff,pipeline,Medium Pipeline,749.635093,5.639913,6.135503,nh3
+h2_25bar,S4,100,ehb_high,Ibese Cement,6.158109,8458093ffffffff,pipeline,Small Pipeline,1090.883753,5.367379,6.285445,direct_h2
+h2_25bar,S4,100,ehb_high,Obu Cement,6.339724,8458541ffffffff,pipeline,Small Pipeline,890.643372,5.289849,6.206165,nh3
+h2_25bar,S4,100,ehb_high,Kalambaina Cement,5.732191,8458159ffffffff,pipeline,Small Pipeline,78.285933,5.598244,6.159833,direct_h2
+h2_25bar,S4,100,pipeline_max_200km,Obajana Cement,7.382052,8458093ffffffff,trucking,,749.635093,5.639913,6.135503,nh3
+h2_25bar,S4,100,pipeline_max_200km,Ibese Cement,7.467816,8458159ffffffff,trucking,,754.139810,5.708427,6.285445,nh3
+h2_25bar,S4,100,pipeline_max_200km,Obu Cement,7.001461,8458ab7ffffffff,pipeline,Small Pipeline,118.808451,6.802187,6.206165,nh3
+h2_25bar,S4,100,pipeline_max_200km,Kalambaina Cement,5.760101,8458159ffffffff,pipeline,Small Pipeline,78.285933,5.598244,6.159833,direct_h2
+h2_25bar,S4,100,trucking_only,Obajana Cement,7.382052,8458093ffffffff,trucking,,749.635093,5.639913,6.135503,nh3
+h2_25bar,S4,100,trucking_only,Ibese Cement,7.467816,8458159ffffffff,trucking,,754.139810,5.708427,6.285445,nh3
+h2_25bar,S4,100,trucking_only,Obu Cement,7.195617,84580e5ffffffff,trucking,,659.541523,5.590324,6.206165,nh3
+h2_25bar,S4,100,trucking_only,Kalambaina Cement,5.970730,8458153ffffffff,local,,1.479208,5.943388,6.159833,direct_h2

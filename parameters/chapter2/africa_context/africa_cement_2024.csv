@@ -1,0 +1,55 @@
+country,usgs_country,cement_production_2024_mt,data_status,source,coverage_note
+Algeria,Algeria,35.000,estimated,https://www.usgs.gov/centers/national-minerals-information-center/algeria,
+Angola,Angola,3.400,estimated,https://www.usgs.gov/centers/national-minerals-information-center/angola,
+Benin,Benin,3.200,estimated,https://www.usgs.gov/centers/national-minerals-information-center/benin,
+Botswana,Botswana,,not reported,https://www.usgs.gov/centers/national-minerals-information-center/botswana,No 2024 hydraulic-cement value in the USGS production table
+Burkina Faso,Burkina Faso,3.400,estimated,https://www.usgs.gov/centers/national-minerals-information-center/burkina-faso,
+Burundi,Burundi,0.150,estimated,https://www.usgs.gov/centers/national-minerals-information-center/burundi,
+Cabo Verde,Cabo Verde,,not reported,https://www.usgs.gov/centers/national-minerals-information-center/cabo-verde,No 2024 hydraulic-cement value in the USGS production table
+Cameroon,Cameroon,5.000,estimated,https://www.usgs.gov/centers/national-minerals-information-center/cameroon,
+Central African Rep.,Central African Republic,,not reported,https://www.usgs.gov/centers/national-minerals-information-center/central-african-republic,No 2024 hydraulic-cement value in the USGS production table
+Chad,Chad,0.300,estimated,https://www.usgs.gov/centers/national-minerals-information-center/chad,
+Comoros,Comoros,,not reported,https://www.usgs.gov/centers/national-minerals-information-center/comoros,No 2024 hydraulic-cement value in the USGS production table
+Congo,Congo (Brazzaville),1.200,estimated,https://www.usgs.gov/centers/national-minerals-information-center/congo-brazzaville,
+Dem. Rep. Congo,Congo (Kinshasa),2.285895,reported,https://www.usgs.gov/centers/national-minerals-information-center/congo-kinshasa,
+Côte d'Ivoire,Côte d'Ivoire,5.000,estimated,https://www.usgs.gov/centers/national-minerals-information-center/cote-divoire,
+Djibouti,Djibouti,0.600,estimated,https://www.usgs.gov/centers/national-minerals-information-center/djibouti,
+Egypt,Egypt,53.000,estimated,https://www.usgs.gov/centers/national-minerals-information-center/egypt,
+Equatorial Guinea,Equatorial Guinea,,not reported,https://www.usgs.gov/centers/national-minerals-information-center/equatorial-guinea,No 2024 hydraulic-cement value in the USGS production table
+Eritrea,Eritrea,0.180,estimated,https://www.usgs.gov/centers/national-minerals-information-center/eritrea,
+eSwatini,Eswatini,,not reported,https://www.usgs.gov/centers/national-minerals-information-center/eswatini,No 2024 hydraulic-cement value in the USGS production table
+Ethiopia,Ethiopia,11.000,estimated,https://www.usgs.gov/centers/national-minerals-information-center/ethiopia,Ethiopian fiscal year
+Gabon,Gabon,0.540,estimated,https://www.usgs.gov/centers/national-minerals-information-center/gabon,
+Gambia,Gambia,,not reported,https://www.usgs.gov/centers/national-minerals-information-center/gambia,No 2024 hydraulic-cement value in the USGS production table
+Ghana,Ghana,7.800,estimated,https://www.usgs.gov/centers/national-minerals-information-center/ghana,
+Guinea,Guinea,1.900,estimated,https://www.usgs.gov/centers/national-minerals-information-center/guinea,
+Guinea-Bissau,Guinea-Bissau,,not reported,https://www.usgs.gov/centers/national-minerals-information-center/guinea-bissau,No 2024 hydraulic-cement value in the USGS production table
+Kenya,Kenya,8.852600,reported,https://www.usgs.gov/centers/national-minerals-information-center/kenya,
+Lesotho,Lesotho,,not reported,https://www.usgs.gov/centers/national-minerals-information-center/lesotho,No 2024 hydraulic-cement value in the USGS production table
+Liberia,Liberia,0.706629,reported,https://www.usgs.gov/centers/national-minerals-information-center/liberia,
+Libya,Libya,5.800,estimated,https://www.usgs.gov/centers/national-minerals-information-center/libya,
+Madagascar,Madagascar,0.150,estimated,https://www.usgs.gov/centers/national-minerals-information-center/madagascar,
+Malawi,Malawi,,not reported,https://www.usgs.gov/centers/national-minerals-information-center/malawi,No 2024 hydraulic-cement value in the USGS production table
+Mali,Mali,1.900,estimated,https://www.usgs.gov/centers/national-minerals-information-center/mali,
+Mauritania,Mauritania,1.000,estimated,https://www.usgs.gov/centers/national-minerals-information-center/mauritania,
+Mauritius,Mauritius,,not reported,https://www.usgs.gov/centers/national-minerals-information-center/mauritius,No 2024 hydraulic-cement value in the USGS production table
+Morocco,Morocco,13.700,estimated,https://www.usgs.gov/centers/national-minerals-information-center/morocco,USGS reports Morocco and Western Sahara jointly
+Mozambique,Mozambique,2.621891,reported,https://www.usgs.gov/centers/national-minerals-information-center/mozambique,
+Namibia,Namibia,0.970,estimated,https://www.usgs.gov/centers/national-minerals-information-center/namibia,
+Niger,Niger,0.450,estimated,https://www.usgs.gov/centers/national-minerals-information-center/niger,
+Nigeria,Nigeria,30.000,estimated,https://www.usgs.gov/centers/national-minerals-information-center/nigeria,
+Rwanda,Rwanda,0.950,estimated,https://www.usgs.gov/centers/national-minerals-information-center/rwanda,
+Sao Tome and Principe,Sao Tome and Principe,,not reported,https://www.usgs.gov/centers/national-minerals-information-center/sao-tome-and-principe,No 2024 hydraulic-cement value in the USGS production table
+Senegal,Senegal,9.000,estimated,https://www.usgs.gov/centers/national-minerals-information-center/senegal,
+Seychelles,Seychelles,,not reported,https://www.usgs.gov/centers/national-minerals-information-center/seychelles,No 2024 hydraulic-cement value in the USGS production table
+Sierra Leone,Sierra Leone,0.360,estimated,https://www.usgs.gov/centers/national-minerals-information-center/sierra-leone,
+Somalia,Somalia,,not reported,https://www.usgs.gov/centers/national-minerals-information-center/somalia,No 2024 hydraulic-cement value in the USGS production table
+South Africa,South Africa,,not reported,https://www.usgs.gov/centers/national-minerals-information-center/south-africa,The 2024 USGS country production table does not report hydraulic cement
+S. Sudan,South Sudan,,not reported,https://www.usgs.gov/centers/national-minerals-information-center/south-sudan,No 2024 hydraulic-cement value in the USGS production table
+Sudan,Sudan,2.000,estimated,https://www.usgs.gov/centers/national-minerals-information-center/sudan,
+Tanzania,Tanzania,10.930,reported,https://www.usgs.gov/centers/national-minerals-information-center/tanzania,
+Togo,Togo,1.700,estimated,https://www.usgs.gov/centers/national-minerals-information-center/togo,
+Tunisia,Tunisia,6.611300,reported,https://www.usgs.gov/centers/national-minerals-information-center/tunisia,Sum of gray Portland cement (6.2794 Mt) and white cement (0.3319 Mt)
+Uganda,Uganda,5.300,estimated,https://www.usgs.gov/centers/national-minerals-information-center/uganda,
+Zambia,Zambia,3.262319,reported,https://www.usgs.gov/centers/national-minerals-information-center/zambia,
+Zimbabwe,Zimbabwe,1.400,estimated,https://www.usgs.gov/centers/national-minerals-information-center/zimbabwe,

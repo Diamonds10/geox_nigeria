@@ -1,0 +1,5 @@
+counterfactual,thermal_share_sum,weighted_price_low_eur_per_gj_lhv,weighted_price_central_eur_per_gj_lhv,weighted_price_high_eur_per_gj_lhv,weighted_combustion_ef_tco2_per_gj_lhv,scope_note
+petcoke_benchmark,1.0,2.6,3.9,5.9,0.0975,combustion CO2 only; upstream lifecycle emissions excluded
+coal_benchmark,1.0,4.0,6.0,9.0,0.0946,combustion CO2 only; upstream lifecycle emissions excluded
+natural_gas_benchmark,1.0,2.0,2.5,4.0,0.0561,combustion CO2 only; upstream lifecycle emissions excluded
+dangote_2023_proxy,1.0,2.728932,4.067088,6.405245,0.070922,combustion CO2 only; upstream lifecycle emissions excluded

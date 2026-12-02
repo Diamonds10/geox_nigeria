@@ -1,0 +1,24 @@
+pathway,stage,model_location,pricing_status,output_or_assumption,thesis_treatment
+direct_h2,renewable_generation_and_electrolysis,GeoX production optimisation,priced,H2 production on the model HHV bus,Core
+direct_h2,production_h2_storage,GeoX production optimisation,priced,Optimised storage at production site,Core
+direct_h2,water_supply,GeoX water-cost layer,priced,Least-cost freshwater or ocean-water screening source,Core
+direct_h2,pipeline_transport,GeoX transport optimisation,priced,Generic pipeline class and geodesic distance; nominal 25-bar industrial handoff,Core option
+direct_h2,tube_trailer_transport,GeoX transport optimisation,priced,500-bar compression and compressed-H2 truck fleet; regulated before kiln use,Core option
+direct_h2,road_access,GeoX transport optimisation,priced,Straight road-connection screening cost,Core option
+direct_h2,demand_site_buffer,Post-boundary sensitivity,outside_common_boundary,Continuous kiln supply requires a receiving buffer,"6-hour and 24-hour cases priced with benchmark H2 storage CAPEX"
+direct_h2,pressure_regulation_and_burner_train,Outside custody-transfer boundary,outside_common_boundary,Hydrogen injection is near atmospheric pressure; 25 or 500 bar is not the burner pressure,Common kiln-integration exclusion for both routes
+direct_h2,delivery_loss,Post-boundary sensitivity,outside_common_boundary,Zero in headline custody-transfer result,"0.5% and 2% final-loss sensitivities"
+nh3_carrier,renewable_generation_electrolysis_and_haber_bosch,GeoX production optimisation,priced,NH3 at production site including nitrogen and synthesis energy represented by Haber-Bosch link,Core
+nh3_carrier,production_h2_and_nh3_storage,GeoX production optimisation,priced,Optimised production-side storage,Core
+nh3_carrier,water_supply,GeoX water-cost layer,priced,Least-cost freshwater or ocean-water screening source,Core
+nh3_carrier,nh3_transport,GeoX transport optimisation,priced,NH3 truck or generic NH3 pipeline using geodesic distance,Core option
+nh3_carrier,road_access,GeoX transport optimisation,priced,Straight road-connection screening cost,Core option
+nh3_carrier,reconversion_recovery,External PURE_CENTRAL post-processor,priced through increased upstream NH3 demand,90% recoverable fraction of stoichiometric H2,Core mass balance
+nh3_carrier,cracker_capital_and_fixed_opex,External PURE_CENTRAL post-processor,priced,Scaled literature-bound cracker CAPEX and fixed O&M,Core sensitivity assumption
+nh3_carrier,cracker_heat,External PURE_CENTRAL post-processor,priced,8 kWh heat per kg useful H2 at EUR0.02 per kWh,Core sensitivity assumption
+nh3_carrier,h2_n2_separation_and_nh3_polishing,External PURE_CENTRAL post-processor,priced as aggregate electricity,2 kWh electricity per kg useful H2; equipment conceptually included in aggregate cracker CAPEX,Core sensitivity assumption; not a vendor design
+nh3_carrier,receiving_storage_and_vaporisation,External terminal post-processor,priced,"Low central and high storage/vaporisation cases scaled to each plant",Core uses TERMINAL_CENTRAL; low/high are sensitivities
+nh3_carrier,final_h2_buffer,Post-boundary sensitivity,outside_common_boundary,Continuous kiln supply requires a post-cracker buffer,"6-hour and 24-hour cases priced with benchmark H2 storage CAPEX"
+nh3_carrier,pressure_regulation_and_burner_train,Outside custody-transfer boundary,outside_common_boundary,Nominal cracker output is 20 bar and is regulated before kiln use,Common kiln-integration exclusion for both routes
+nh3_carrier,upstream_handling_loss,External cracker scenario register,priced through increased NH3 mass only in non-zero sensitivity,PURE_CENTRAL assumes zero routine handling loss; conservative case tests 0.5%,Do not present zero as empirical evidence
+nh3_carrier,direct_nh3_firing,Outside boundary,excluded,NH3 is cracked to H2 rather than fired directly,Separate optional pathway only

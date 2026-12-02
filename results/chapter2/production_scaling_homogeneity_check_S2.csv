@@ -1,0 +1,5 @@
+product,comparison,demand_factor,hexagons_land_not_binding,max_abs_relative_unit_cost_difference,hexagons_land_binding_feasible,median_unit_cost_rise_when_binding,hexagons_infeasible_at_higher_demand,result
+hydrogen,60% vs 30%,2.0,70,1.0935061744987706e-09,421,0.25081491164580516,58,pass
+hydrogen,100% vs 30%,3.3333333333333335,0,,146,0.561906152641561,403,not testable (land binds at every hexagon)
+ammonia,60% vs 30%,2.0,70,1.3322676295501878e-14,282,0.06700121559685657,196,pass
+ammonia,100% vs 30%,3.3333333333333335,10,8.992806499463768e-15,36,0.015747635100342494,502,pass

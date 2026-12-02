@@ -1,0 +1,4 @@
+case,buffer_hours,final_delivery_loss_fraction,interpretation,evidence_status
+CUSTODY_TRANSFER_BASE,0,0,Headline cost ends at the cement-site custody-transfer inlet; common downstream equipment is excluded from both routes.,defined functional boundary
+BUFFER_6H_LOSS_0P5,6,0.005,Screening case for a six-hour final H2 buffer and 0.5% loss between custody transfer and useful kiln delivery.,explicit assumption; not a vendor design
+BUFFER_24H_LOSS_2P0,24,0.02,Stress case for a one-day final H2 buffer and 2% loss between custody transfer and useful kiln delivery.,explicit assumption; not a vendor design
